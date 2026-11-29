@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { MEDIA_REVIEW_MIGRATIONS } from './verify-local-media-security.mjs';
+import { MEDIA_REVIEW_MIGRATIONS,MEDIA_CURRENT_MIGRATIONS,MEDIA_EXPIRY_MIGRATION } from './verify-local-media-security.mjs';
 const normalize=text=>text.replaceAll('\r\n','\n');
 export function parseAddedMigrationPatch(text){
  const entries=[];
@@ -25,7 +25,7 @@ export function parseAddedMigrationPatch(text){
 }
 export async function verifyMigrationArtifacts(root=process.cwd()){
  const artifacts=[['docs/evidence/privacy-boards-migration-drafts-20261020.patch',MEDIA_REVIEW_MIGRATIONS.slice(0,4)],['docs/evidence/privacy-blocker-remediation-forward-20261021.patch',MEDIA_REVIEW_MIGRATIONS.slice(4)]];
- assert.deepEqual([...MEDIA_REVIEW_MIGRATIONS].sort(),MEDIA_REVIEW_MIGRATIONS,'Migration dependency order changed');
+ assert.deepEqual([...MEDIA_CURRENT_MIGRATIONS].sort(),MEDIA_CURRENT_MIGRATIONS,'Migration dependency order changed');
  const results=[];
  for(const [artifact,expected] of artifacts){
   const entries=parseAddedMigrationPatch(await readFile(resolve(root,artifact),'utf8'));
@@ -36,6 +36,9 @@ export async function verifyMigrationArtifacts(root=process.cwd()){
    results.push({artifact,path:entry.path,sha256:createHash('sha256').update(source).digest('hex')});
   }
  }
+ const path='supabase/migrations/'+MEDIA_EXPIRY_MIGRATION;
+ const source=await readFile(resolve(root,path),'utf8');
+ results.push({artifact:null,path,sha256:createHash('sha256').update(source).digest('hex')});
  return results;
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){

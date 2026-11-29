@@ -70,6 +70,8 @@ jobs:
         run: psql -X -v ON_ERROR_STOP=1 -f tests/security/assertions.sql
       - name: Verify per-account View Once authorization and races
         run: node scripts/verify-local-media-security.mjs
+      - name: Verify recipient expiry, lock-wait rollback and durable owner rights
+        run: node scripts/verify-local-media-expiry.mjs
       - name: Verify canonical Keep authorization and cleanup
         run: node scripts/verify-local-keeps.mjs
       - name: Verify legacy library recovery and retention lifecycle

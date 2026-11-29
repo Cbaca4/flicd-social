@@ -8,6 +8,7 @@
     "build": "vite build",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:security:expiry": "node scripts/verify-local-media-expiry.mjs",
     "lint": "eslint . --ext js,jsx --max-warnings=0",
     "music:upload": "node scripts/upload-beta-music.mjs"
   },

@@ -10,8 +10,12 @@ export const MEDIA_REVIEW_MIGRATIONS = [
  '20261020010000_keep_library_and_legacy_review.sql','20261020011000_media_authority_final_boundaries.sql',
  '20261021010000_preserve_media_identity_and_legacy_evidence.sql',
 ];
+// Historical review payloads stay immutable; new corrections apply afterward.
+export const MEDIA_EXPIRY_MIGRATION = '20261129010000_enforce_private_media_post_lifetime.sql';
+export const MEDIA_CURRENT_MIGRATIONS = [...MEDIA_REVIEW_MIGRATIONS, MEDIA_EXPIRY_MIGRATION];
 export async function applyKeepDrafts(db,{remediation=true}={}) {
- for(const file of MEDIA_REVIEW_MIGRATIONS.slice(1,remediation?undefined:-1))await db.file('supabase/migrations/'+file);
+ const migrations=remediation?MEDIA_CURRENT_MIGRATIONS.slice(1):MEDIA_REVIEW_MIGRATIONS.slice(1,-1);
+ for(const file of migrations)await db.file('supabase/migrations/'+file);
 }
 export async function setupMediaDatabase({drafts=true,full=false,remediation=true}={}) {
   const db=await createLocalDatabase();

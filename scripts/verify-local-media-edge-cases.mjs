@@ -1,15 +1,20 @@
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
-import { setupMediaDatabase,MEDIA_REVIEW_MIGRATIONS,seedOnce,actor,USERS,SESSIONS,binding } from './verify-local-media-security.mjs';
+import { setupMediaDatabase,MEDIA_CURRENT_MIGRATIONS,seedOnce,actor,USERS,SESSIONS,binding } from './verify-local-media-security.mjs';
 const db=await setupMediaDatabase({drafts:false});
 const page=(dump,who='follower')=>({...actor(who),dump_id:dump.id,attempt_id:randomUUID(),binding_hash:binding(randomUUID())});
 try {
  const legacy=await seedOnce(db,USERS.stranger);
- await db.sql(`UPDATE public.dumps SET created_at=clock_timestamp()-interval '40 days',once_viewed_at=clock_timestamp() WHERE id='${legacy.id}'; INSERT INTO public.dump_views(dump_id,user_id) VALUES('${legacy.id}','${USERS.owner}');`);
- for(const file of MEDIA_REVIEW_MIGRATIONS)await db.file('supabase/migrations/'+file);
+ await db.sql(`UPDATE public.dumps SET created_at=clock_timestamp()-interval '23 hours',once_viewed_at=clock_timestamp() WHERE id='${legacy.id}'; INSERT INTO public.dump_views(dump_id,user_id) VALUES('${legacy.id}','${USERS.owner}');`);
+ for(const file of MEDIA_CURRENT_MIGRATIONS)await db.file('supabase/migrations/'+file);
  await assert.rejects(db.rpc('media_claim_view_once',page(legacy,'owner')),/media_consumed/);
  assert.equal((await db.rpc('media_claim_view_once',page(legacy))).status,'claimed');
- console.log('PASS: legacy per-account consumption backfills closed, global timestamps and 40-day age do not consume another account');
+ console.log('PASS: live-age legacy consumption backfills closed per account; global timestamps do not consume another account');
+ const expiredLegacy=await seedOnce(db,USERS.stranger);
+ await db.sql(`UPDATE public.dumps SET created_at=clock_timestamp()-interval '40 days' WHERE id='${expiredLegacy.id}'`);
+ await assert.rejects(db.rpc('media_claim_view_once',page(expiredLegacy)),/media_forbidden/);
+ assert.equal(await db.sql(`SELECT count(*) FROM private.view_once_claims WHERE dump_id='${expiredLegacy.id}'`),'0');
+ console.log('PASS: unconsumed legacy-age View Once post denies fresh claims without creating permanent consumption');
  const archived=await seedOnce(db);const archivedPath=USERS.owner+'/'+archived.id+'/0.png';
  await db.sql(`DELETE FROM storage.objects WHERE name LIKE '%${archived.id}/0.png'; INSERT INTO storage.objects(bucket_id,name) VALUES('flicd-archive','${archivedPath}'); INSERT INTO public.flicd_archive_items(user_id,dump_id,item_position,archive_path) VALUES('${USERS.owner}','${archived.id}',0,'${archivedPath}');`);
  const p=page(archived),grant=await db.rpc('media_claim_view_once',p);

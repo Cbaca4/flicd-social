@@ -1,7 +1,7 @@
 // Rehearse forward application to an existing synthetic four-draft database.
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
-import { setupMediaDatabase,seedOnce,actor,USERS,MEDIA_REVIEW_MIGRATIONS } from './verify-local-media-security.mjs';
+import { setupMediaDatabase,seedOnce,actor,USERS,MEDIA_REVIEW_MIGRATIONS,MEDIA_EXPIRY_MIGRATION } from './verify-local-media-security.mjs';
 const db=await setupMediaDatabase({full:true,remediation:false});
 try {
  const source=await seedOnce(db,USERS.owner,'24h');
@@ -16,6 +16,7 @@ try {
  await db.sql("INSERT INTO public.__flicd_staging_marker VALUES('SYNTHETIC_STAGING_ONLY')");
  console.log('PASS: forward migration fails transactionally without the synthetic marker, leaving prior schema unchanged');
  await db.file(forward);
+ await db.file('supabase/migrations/'+MEDIA_EXPIRY_MIGRATION);
  assert.equal(await db.sql(`SELECT json_build_object('items',(SELECT json_agg(row(id,position,image_path)) FROM public.dump_items WHERE dump_id='${source.id}'),'keep',(SELECT row_to_json(k) FROM private.photo_keeps k WHERE id='${keep.id}'))`),before);
  assert.ok((await db.rpc('media_keep_frame',{...actor('follower'),keep_id:keep.id})).path);
  assert.equal(await db.sql(`SELECT count(*) FROM private.legacy_saved_records WHERE id='${id}' AND board_id IS NULL AND historical_evidence<>'{}'::jsonb AND source_author_id='${USERS.owner}'`),'1');
