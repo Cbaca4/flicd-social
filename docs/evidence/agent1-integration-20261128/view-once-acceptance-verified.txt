@@ -1,0 +1,18 @@
+PASS: author reopens original twice without consuming any recipient allowance (SQL authority, not hosted browser)
+PASS: recipient gets one claim and replay after close is denied
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Missing expected rejection: RELEASE BLOCKER: a recipient must not acquire a fresh View Once claim after 24-hour post expiry
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/verify-view-once-acceptance.mjs:27:3 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: /media_forbidden|media_expired/,
+  operator: 'rejects',
+  diff: 'simple'
+}
+
+Node.js v22.23.2

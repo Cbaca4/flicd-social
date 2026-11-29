@@ -1,0 +1,56 @@
+npm notice run flicd@0.1.0 test
+npm notice run vitest run
+
+ RUN  v5.0.0 C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128
+
+ ❯ src/features/companion/visual-tests/fixtureStyles.test.js (6 tests | 1 failed) 112ms
+   × preserves the real application root theme when removing its offline font import 10ms
+ ❯ src/features/companion/art/companionArt.test.js (28 tests | 1 failed) 3396ms
+   ❯ fitted Companion art (28)
+     × preserves every approved reference and original base asset byte-for-byte 10ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/companion/art/companionArt.test.js > fitted Companion art > preserves every approved reference and original base asset byte-for-byte
+AssertionError: src/features/companion/prototype/evidence/browser-results.json: expected '39bf572bde7e554cab790f475b8df65d4db7b…' to be 'c0275cf3c9a06db1f947840ca05c968528ddd…' // Object.is equality
+
+Expected: "c0275cf3c9a06db1f947840ca05c968528dddccbdff7f64068de624ab67572ee"
+Received: "39bf572bde7e554cab790f475b8df65d4db7b8e512b3ac92d54232f0cdf7d177"
+
+ ❯ src/features/companion/art/companionArt.test.js:17:83
+     15|     const manifest = JSON.parse(readFileSync("src/features/companion/v…
+     16|     for (const [path, hash] of Object.entries(manifest)) {
+     17|       expect(createHash("sha256").update(readFileSync(path)).digest("h…
+       |                                                                                   ^
+     18|     }
+     19|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/features/companion/visual-tests/fixtureStyles.test.js > preserves the real application root theme when removing its offline font import
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/features/companion/visual-tests/fixtureStyles.test.js:12:74
+     10|   const imported = applicationCSS.slice(0, applicationCSS.indexOf("\n"…
+     11|   expect(imported).toContain("400;500;600;700");
+     12|   expect(stripFixtureFontImports(applicationCSS).startsWith("\n:root{"…
+       |                                                                          ^
+     13|   expect(stripFixtureFontImports(applicationCSS)).toBe(applicationCSS.…
+     14| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 97 passed (99)
+      Tests  2 failed | 674 passed (676)
+   Start at  20:38:28
+   Duration  26.97s (environment 77%, import 14%, tests 7%, transform 2%)
+
+    Isolate  99 workers spawned · ~4.51s startup each (spawn + environment, per file)
+             at least ~14.90s faster with isolate: false — reuses workers across files instead of one per file

@@ -1,0 +1,38 @@
+{
+  "scope": "REAL FlicdApp/BoardStudio/StrictMode in Chrome, synthetic Auth/API and other child surfaces; no hosted system",
+  "checks": [
+    {
+      "name": "desktop-board",
+      "status": "PASS"
+    },
+    {
+      "name": "desktop-lookup",
+      "status": "PASS"
+    },
+    {
+      "name": "desktop-dump",
+      "status": "PASS"
+    },
+    {
+      "name": "desktop-roll",
+      "status": "PASS"
+    },
+    {
+      "name": "mobile-board",
+      "status": "PASS"
+    },
+    {
+      "name": "mobile-lookup",
+      "status": "PASS"
+    },
+    {
+      "name": "mobile-dump",
+      "status": "PASS"
+    },
+    {
+      "name": "mobile-roll",
+      "status": "PASS"
+    }
+  ],
+  "exceptions": []
+}

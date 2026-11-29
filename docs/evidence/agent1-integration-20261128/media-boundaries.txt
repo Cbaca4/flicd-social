@@ -1,0 +1,91 @@
+PASS: bound original cannot be recreated over an archived Keep by its uploader
+PASS: first-time owner upload and pending-upload cleanup work; unrelated and anonymous uploads fail
+PASS: active, missing and deleted original addresses remain bound without tombstones
+PASS: missing archive paths reject uploader and unrelated INSERTs while trusted archive recovery works
+PASS: permissive policy overlap, forged object metadata, UPDATE rename and upsert cannot replace a bound path
+PASS: source lookup rejects replacement Storage identities even when paths and client metadata are copied
+PASS: deleted source UUIDs cannot be rebound and reused positions cannot borrow old archive provenance
+PASS: source deletion preserves unresolved legacy evidence and snapshot without authorizing media
+PASS: quarantine preserves source identity but does not clone unrelated original captions into retention evidence
+PASS: author role post deletion quarantines unresolved identity/provenance and revokes verified Keeps immediately
+PASS: old pending, done and active-lease jobs cannot destroy held snapshots through lease/reconciliation/worker
+PASS: entitlement review and Keep removal alone never release snapshot retention
+PASS: a retention review for the wrong source UUID cannot release an otherwise eligible snapshot
+PASS: confirmed Keep removal plus exact provenance/retention review cleans only its snapshot and preserves historical evidence
+PASS: source deletion and confirmed Keep deletion have distinct audit states; only adjudicated snapshots queue
+PASS: unreviewed claimant sharing a snapshot address blocks cleanup even when another claimant is approved
+PASS: unrelated roles cannot read/approve/delete private legacy evidence or invoke cleanup; source deletion rollback preserves access
+{
+  "suite": "audit blocker regressions",
+  "checks": 17,
+  "results": [
+    {
+      "name": "bound original cannot be recreated over an archived Keep by its uploader",
+      "status": "PASS"
+    },
+    {
+      "name": "first-time owner upload and pending-upload cleanup work; unrelated and anonymous uploads fail",
+      "status": "PASS"
+    },
+    {
+      "name": "active, missing and deleted original addresses remain bound without tombstones",
+      "status": "PASS"
+    },
+    {
+      "name": "missing archive paths reject uploader and unrelated INSERTs while trusted archive recovery works",
+      "status": "PASS"
+    },
+    {
+      "name": "permissive policy overlap, forged object metadata, UPDATE rename and upsert cannot replace a bound path",
+      "status": "PASS"
+    },
+    {
+      "name": "source lookup rejects replacement Storage identities even when paths and client metadata are copied",
+      "status": "PASS"
+    },
+    {
+      "name": "deleted source UUIDs cannot be rebound and reused positions cannot borrow old archive provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "source deletion preserves unresolved legacy evidence and snapshot without authorizing media",
+      "status": "PASS"
+    },
+    {
+      "name": "quarantine preserves source identity but does not clone unrelated original captions into retention evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "author role post deletion quarantines unresolved identity/provenance and revokes verified Keeps immediately",
+      "status": "PASS"
+    },
+    {
+      "name": "old pending, done and active-lease jobs cannot destroy held snapshots through lease/reconciliation/worker",
+      "status": "PASS"
+    },
+    {
+      "name": "entitlement review and Keep removal alone never release snapshot retention",
+      "status": "PASS"
+    },
+    {
+      "name": "a retention review for the wrong source UUID cannot release an otherwise eligible snapshot",
+      "status": "PASS"
+    },
+    {
+      "name": "confirmed Keep removal plus exact provenance/retention review cleans only its snapshot and preserves historical evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "source deletion and confirmed Keep deletion have distinct audit states; only adjudicated snapshots queue",
+      "status": "PASS"
+    },
+    {
+      "name": "unreviewed claimant sharing a snapshot address blocks cleanup even when another claimant is approved",
+      "status": "PASS"
+    },
+    {
+      "name": "unrelated roles cannot read/approve/delete private legacy evidence or invoke cleanup; source deletion rollback preserves access",
+      "status": "PASS"
+    }
+  ]
+}

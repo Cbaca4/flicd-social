@@ -1,0 +1,30 @@
+{
+  "checks": 5,
+  "results": [
+    {
+      "artifact": "docs/evidence/privacy-boards-migration-drafts-20261020.patch",
+      "path": "supabase/migrations/20261019010000_per_account_view_once.sql",
+      "sha256": "635310012b79b6eef55481f70ff931f12605631cb63c50c860b40c8eac841df7"
+    },
+    {
+      "artifact": "docs/evidence/privacy-boards-migration-drafts-20261020.patch",
+      "path": "supabase/migrations/20261019011000_managed_photo_keeps.sql",
+      "sha256": "22dd2e94879ef028781b73cc500698f209bd0277ed137dac7ce1b97effab31b6"
+    },
+    {
+      "artifact": "docs/evidence/privacy-boards-migration-drafts-20261020.patch",
+      "path": "supabase/migrations/20261020010000_keep_library_and_legacy_review.sql",
+      "sha256": "1ba768f34561bc2177e3eba97ada22c0b5c51d1642d4aec407045c874428a8d7"
+    },
+    {
+      "artifact": "docs/evidence/privacy-boards-migration-drafts-20261020.patch",
+      "path": "supabase/migrations/20261020011000_media_authority_final_boundaries.sql",
+      "sha256": "e69dc34a416a426e2b94eb3f0374e4f1449fee94c082ee4cee1ee8afd072db88"
+    },
+    {
+      "artifact": "docs/evidence/privacy-blocker-remediation-forward-20261021.patch",
+      "path": "supabase/migrations/20261021010000_preserve_media_identity_and_legacy_evidence.sql",
+      "sha256": "95e4ed8ab65e62818a9110d962afc4ccb9262b3953fc456b59a5f37b4b166698"
+    }
+  ]
+}

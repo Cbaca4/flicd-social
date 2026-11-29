@@ -1,0 +1,618 @@
+{
+  "scope": "real Chrome/components/HTTP/PostgreSQL, synthetic Auth/Storage, no hosted provider",
+  "browser": "Chrome/158.0.8127.88",
+  "checks": [
+    {
+      "name": "desktop StrictMode My Photos uses private Blob media that actually decodes",
+      "status": "PASS"
+    },
+    {
+      "name": "Kept from Others groups an expired authorized photo by stable creator UUID",
+      "status": "PASS"
+    },
+    {
+      "name": "existing Keep links to two custom Boards with one entitlement and zero new Storage objects",
+      "status": "PASS"
+    },
+    {
+      "name": "custom Board creation, customization and pinning work through owner RLS",
+      "status": "PASS"
+    },
+    {
+      "name": "legacy Saves remain visible as preserved review records without media URLs",
+      "status": "PASS"
+    },
+    {
+      "name": "removing one Board membership retains the same photo in its other Board and creator group",
+      "status": "PASS"
+    },
+    {
+      "name": "block and unblock suspend then restore an existing expired Keep without deleting it",
+      "status": "PASS"
+    },
+    {
+      "name": "lost claim acknowledgement consumes once, but only the SAME live page can recover",
+      "status": "PASS"
+    },
+    {
+      "name": "refresh/new page preserves metadata/interactions but cannot establish another viewing session",
+      "status": "PASS"
+    },
+    {
+      "name": "simultaneous independent same-account browser pages have exactly one winner",
+      "status": "PASS"
+    },
+    {
+      "name": "a different eligible account can view that same post independently on mobile and swipe all frames",
+      "status": "PASS"
+    },
+    {
+      "name": "mobile collection layout stays within viewport and an unorganized Keep can be removed independently",
+      "status": "PASS"
+    },
+    {
+      "name": "own expired Archive saves the selected original position 7 rather than dense index 1",
+      "status": "PASS"
+    },
+    {
+      "name": "owner Archive displays legitimate View Once management without any Keep shortcut",
+      "status": "PASS"
+    },
+    {
+      "name": "A3-R3-001 desktop Cancel blocks delayed identity dispatch and preserves replacement=false",
+      "status": "PASS"
+    },
+    {
+      "name": "A3-R3-001 desktop Cancel blocks delayed identity dispatch and preserves replacement=true",
+      "status": "PASS"
+    },
+    {
+      "name": "A3-R3-001 desktop Cancel blocks delayed session dispatch and preserves replacement=false",
+      "status": "PASS"
+    },
+    {
+      "name": "A3-R3-001 desktop Cancel blocks delayed session dispatch and preserves replacement=true",
+      "status": "PASS"
+    },
+    {
+      "name": "A3-R3-001 mobile Cancel blocks delayed identity dispatch and preserves replacement=false",
+      "status": "PASS"
+    },
+    {
+      "name": "A3-R3-001 mobile Cancel blocks delayed identity dispatch and preserves replacement=true",
+      "status": "PASS"
+    },
+    {
+      "name": "A3-R3-001 mobile Cancel blocks delayed session dispatch and preserves replacement=false",
+      "status": "PASS"
+    },
+    {
+      "name": "A3-R3-001 mobile Cancel blocks delayed session dispatch and preserves replacement=true",
+      "status": "PASS"
+    },
+    {
+      "name": "Round 3 desktop Board draft never reaches PostgreSQL after delayed identity and B",
+      "status": "PASS"
+    },
+    {
+      "name": "Round 3 desktop Board draft never reaches PostgreSQL after delayed identity and ABA",
+      "status": "PASS"
+    },
+    {
+      "name": "Round 3 mobile Board draft never reaches PostgreSQL after delayed identity and B",
+      "status": "PASS"
+    },
+    {
+      "name": "Round 3 mobile Board draft never reaches PostgreSQL after delayed identity and ABA",
+      "status": "PASS"
+    },
+    {
+      "name": "Round 3 obsolete Viewer claim never reaches the HTTP gateway during credential acquisition (close)",
+      "status": "PASS"
+    },
+    {
+      "name": "Round 3 obsolete Viewer claim never reaches the HTTP gateway during credential acquisition (B)",
+      "status": "PASS"
+    },
+    {
+      "name": "Round 3 obsolete Viewer claim never reaches the HTTP gateway during credential acquisition (ABA)",
+      "status": "PASS"
+    },
+    {
+      "name": "Round 3 unconsumed pending-page fixture still permits one valid accepted claim without refund on close",
+      "status": "PASS"
+    },
+    {
+      "name": "original author deletion revokes new delivery before cleanup and refresh releases stale Blob URLs",
+      "status": "PASS"
+    },
+    {
+      "name": "no unexpected JavaScript runtime exceptions in desktop/mobile component flows",
+      "status": "PASS"
+    }
+  ],
+  "cancellationObservations": [
+    {
+      "mobile": false,
+      "phase": "identity",
+      "replacement": false,
+      "cancelledRows": "0",
+      "liveDraft": null,
+      "cancelledInsertRequests": 0
+    },
+    {
+      "mobile": false,
+      "phase": "identity",
+      "replacement": true,
+      "cancelledRows": "0",
+      "liveDraft": "Replacement Cancelled desktop identity true",
+      "cancelledInsertRequests": 0,
+      "replacementRows": "1"
+    },
+    {
+      "mobile": false,
+      "phase": "session",
+      "replacement": false,
+      "cancelledRows": "0",
+      "liveDraft": null,
+      "cancelledInsertRequests": 0
+    },
+    {
+      "mobile": false,
+      "phase": "session",
+      "replacement": true,
+      "cancelledRows": "0",
+      "liveDraft": "Replacement Cancelled desktop session true",
+      "cancelledInsertRequests": 0,
+      "replacementRows": "1"
+    },
+    {
+      "mobile": true,
+      "phase": "identity",
+      "replacement": false,
+      "cancelledRows": "0",
+      "liveDraft": null,
+      "cancelledInsertRequests": 0
+    },
+    {
+      "mobile": true,
+      "phase": "identity",
+      "replacement": true,
+      "cancelledRows": "0",
+      "liveDraft": "Replacement Cancelled mobile identity true",
+      "cancelledInsertRequests": 0,
+      "replacementRows": "1"
+    },
+    {
+      "mobile": true,
+      "phase": "session",
+      "replacement": false,
+      "cancelledRows": "0",
+      "liveDraft": null,
+      "cancelledInsertRequests": 0
+    },
+    {
+      "mobile": true,
+      "phase": "session",
+      "replacement": true,
+      "cancelledRows": "0",
+      "liveDraft": "Replacement Cancelled mobile session true",
+      "cancelledInsertRequests": 0,
+      "replacementRows": "1"
+    }
+  ],
+  "network": [
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/link",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/unlink",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/safety/status",
+      "status": 200
+    },
+    {
+      "route": "/media/safety/block",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/safety/status",
+      "status": 200
+    },
+    {
+      "route": "/media/safety/block",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/post",
+      "status": 200
+    },
+    {
+      "route": "/media/once/claim",
+      "status": 200
+    },
+    {
+      "route": "/media/once/claim",
+      "status": 200
+    },
+    {
+      "route": "/media/once/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/once/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/once/close",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/post",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/post",
+      "status": 200
+    },
+    {
+      "route": "/media/post",
+      "status": 200
+    },
+    {
+      "route": "/media/once/claim",
+      "status": 200
+    },
+    {
+      "route": "/media/once/claim",
+      "status": 409
+    },
+    {
+      "route": "/media/once/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/once/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/once/close",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/post",
+      "status": 200
+    },
+    {
+      "route": "/media/once/claim",
+      "status": 200
+    },
+    {
+      "route": "/media/once/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/once/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/once/close",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/remove",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/archive",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/save",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/archive",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/owner/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/post",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/post",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/post",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/post",
+      "status": 200
+    },
+    {
+      "route": "/media/once/claim",
+      "status": 200
+    },
+    {
+      "route": "/media/once/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/once/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/once/close",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/frame",
+      "status": 200
+    },
+    {
+      "route": "/media/keeps/frame",
+      "status": 403
+    },
+    {
+      "route": "/media/keeps/list",
+      "status": 200
+    }
+  ],
+  "blockedExternalOrigins": [
+    "https://fonts.googleapis.com"
+  ],
+  "exceptions": []
+}

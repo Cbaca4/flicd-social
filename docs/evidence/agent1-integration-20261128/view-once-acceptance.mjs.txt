@@ -1,0 +1,33 @@
+// Exact-candidate acceptance probe; local synthetic PostgreSQL only.
+// This is kept outside active test discovery so an unresolved gate is explicit.
+import assert from 'node:assert/strict';
+import { randomUUID } from 'node:crypto';
+import { pathToFileURL } from 'node:url';
+const root = 'C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128';
+process.chdir(root);
+const { setupMediaDatabase, seedOnce, actor, binding } = await import(pathToFileURL(root + '/scripts/verify-local-media-security.mjs'));
+const db = await setupMediaDatabase({full:true});
+try {
+  const post = await seedOnce(db);
+  for (let index = 0; index < 2; index++) {
+    const frame = await db.rpc('media_owner_frame', {...actor('owner'), item_id:post.items[0]});
+    assert.equal(frame.bucket, 'flicd-dump-private');
+    assert.equal(typeof frame.path, 'string');
+  }
+  assert.equal(await db.sql(`SELECT count(*) FROM private.view_once_claims WHERE dump_id='${post.id}'`), '0');
+  console.log('PASS: author reopens original twice without consuming any recipient allowance (SQL authority, not hosted browser)');
+  const page = {...actor('follower'), dump_id:post.id, attempt_id:randomUUID(), binding_hash:binding('agent1-live-page')};
+  const grant = await db.rpc('media_claim_view_once', page);
+  assert.equal(grant.status, 'claimed');
+  await db.rpc('media_close_view_once', {...actor('follower'), claim_id:grant.claim_id, binding_hash:page.binding_hash});
+  await assert.rejects(db.rpc('media_claim_view_once', {...page, attempt_id:randomUUID(), binding_hash:binding('agent1-new-page')}), /media_consumed/);
+  console.log('PASS: recipient gets one claim and replay after close is denied');
+  const expired = await seedOnce(db);
+  await db.sql(`UPDATE public.dumps SET created_at=clock_timestamp()-interval '25 hours' WHERE id='${expired.id}'`);
+  await assert.rejects(
+    db.rpc('media_claim_view_once', {...page, dump_id:expired.id, attempt_id:randomUUID()}),
+    /media_forbidden|media_expired/,
+    'RELEASE BLOCKER: a recipient must not acquire a fresh View Once claim after 24-hour post expiry',
+  );
+  console.log('PASS: expired View Once new recipient claim denied');
+} finally { await db.close(); }
