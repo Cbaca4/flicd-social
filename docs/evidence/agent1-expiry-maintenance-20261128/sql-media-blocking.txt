@@ -1,0 +1,2 @@
+PASS: actual block/unblock RPCs suspend canonical Keep and direct original Storage access in both directions without deleting grants; only blocker can remove their block
+PASS: self-block and direct untrusted safety RPC calls denied

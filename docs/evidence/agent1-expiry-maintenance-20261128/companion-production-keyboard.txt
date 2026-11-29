@@ -1,0 +1,58 @@
+{
+  "output": "src\\features\\companion\\visual-tests\\runs\\keyboard-settings-vosNww",
+  "mode": "production CSS",
+  "selections": [
+    {
+      "key": "End",
+      "value": "cosmic",
+      "surfaces": [
+        {
+          "costume": "cosmic",
+          "row": 7,
+          "source": "url(\"http://127.0.0.1:64470/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "costume": "cosmic",
+          "row": 7,
+          "source": "url(\"http://127.0.0.1:64470/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "key": "Home",
+      "value": "none",
+      "surfaces": [
+        {
+          "costume": "none",
+          "row": 0,
+          "source": "url(\"http://127.0.0.1:64470/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "costume": "none",
+          "row": 0,
+          "source": "url(\"http://127.0.0.1:64470/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "key": "ArrowDown",
+      "value": "santa",
+      "surfaces": [
+        {
+          "costume": "santa",
+          "row": 1,
+          "source": "url(\"http://127.0.0.1:64470/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "costume": "santa",
+          "row": 1,
+          "source": "url(\"http://127.0.0.1:64470/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "animation": "Native Home/End switches actual live and preview between walk and sit"
+}

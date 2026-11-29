@@ -1,0 +1,235 @@
+{
+  "mode": "production CSS",
+  "cases": [
+    {
+      "name": "halloween-midnight",
+      "before": [
+        {
+          "season": "halloween",
+          "costume": "none",
+          "pose": "sit",
+          "row": 16,
+          "y": -1152,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:64889/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "halloween",
+          "costume": "none",
+          "pose": "sit",
+          "row": 16,
+          "y": -1152,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:64889/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "after": [
+        {
+          "season": "none",
+          "costume": "none",
+          "pose": "sit",
+          "row": 0,
+          "y": 0,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:64889/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "none",
+          "costume": "none",
+          "pose": "sit",
+          "row": 0,
+          "y": 0,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:64889/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "sameNode": true,
+      "passed": true,
+      "screenshot": "halloween-midnight.png"
+    },
+    {
+      "name": "christmas-midnight",
+      "before": [
+        {
+          "season": "christmas",
+          "costume": "none",
+          "pose": "sit",
+          "row": 20,
+          "y": -1440,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:62898/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "christmas",
+          "costume": "none",
+          "pose": "sit",
+          "row": 20,
+          "y": -1440,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:62898/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "after": [
+        {
+          "season": "none",
+          "costume": "none",
+          "pose": "sit",
+          "row": 0,
+          "y": 0,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:62898/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "none",
+          "costume": "none",
+          "pose": "sit",
+          "row": 0,
+          "y": 0,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:62898/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "sameNode": true,
+      "passed": true,
+      "screenshot": "christmas-midnight.png"
+    },
+    {
+      "name": "valentines-midnight",
+      "before": [
+        {
+          "season": "valentines",
+          "costume": "none",
+          "pose": "sit",
+          "row": 21,
+          "y": -1512,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:53307/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "valentines",
+          "costume": "none",
+          "pose": "sit",
+          "row": 21,
+          "y": -1512,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:53307/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "after": [
+        {
+          "season": "none",
+          "costume": "none",
+          "pose": "sit",
+          "row": 0,
+          "y": 0,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:53307/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "none",
+          "costume": "none",
+          "pose": "sit",
+          "row": 0,
+          "y": 0,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:53307/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "sameNode": true,
+      "passed": true,
+      "screenshot": "valentines-midnight.png"
+    },
+    {
+      "name": "suspended-focus",
+      "before": [
+        {
+          "season": "halloween",
+          "costume": "none",
+          "pose": "sit",
+          "row": 16,
+          "y": -1152,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:64209/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "halloween",
+          "costume": "none",
+          "pose": "sit",
+          "row": 16,
+          "y": -1152,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:64209/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "after": [
+        {
+          "season": "christmas",
+          "costume": "none",
+          "pose": "sit",
+          "row": 20,
+          "y": -1440,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:64209/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "christmas",
+          "costume": "none",
+          "pose": "sit",
+          "row": 20,
+          "y": -1440,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:64209/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "sameNode": true,
+      "passed": true,
+      "screenshot": "suspended-focus.png"
+    },
+    {
+      "name": "suspended-visibility",
+      "before": [
+        {
+          "season": "halloween",
+          "costume": "none",
+          "pose": "sit",
+          "row": 16,
+          "y": -1152,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:53120/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "halloween",
+          "costume": "none",
+          "pose": "sit",
+          "row": 16,
+          "y": -1152,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:53120/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "after": [
+        {
+          "season": "christmas",
+          "costume": "none",
+          "pose": "sit",
+          "row": 20,
+          "y": -1440,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:53120/companion/companion-fitted-sprite.svg\")"
+        },
+        {
+          "season": "christmas",
+          "costume": "none",
+          "pose": "sit",
+          "row": 20,
+          "y": -1440,
+          "size": "1152px 1584px",
+          "source": "url(\"http://127.0.0.1:53120/companion/companion-fitted-sprite.svg\")"
+        }
+      ],
+      "sameNode": true,
+      "passed": true,
+      "screenshot": "suspended-visibility.png"
+    }
+  ]
+}

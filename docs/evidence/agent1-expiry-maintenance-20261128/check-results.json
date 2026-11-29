@@ -1,0 +1,167 @@
+{
+  "expiry-green": {
+    "exit_code": 0
+  },
+  "edge-cases": {
+    "exit_code": 0
+  },
+  "upgrade": {
+    "exit_code": 0
+  },
+  "migration-unit": {
+    "exit_code": 0
+  },
+  "artifacts": {
+    "exit_code": 0
+  },
+  "sql-lint": {
+    "exit_code": 0
+  },
+  "sql-tests": {
+    "exit_code": 0
+  },
+  "sql-build": {
+    "exit_code": 0
+  },
+  "sql-media-security": {
+    "exit_code": 0
+  },
+  "sql-keeps": {
+    "exit_code": 0
+  },
+  "sql-keep-library": {
+    "exit_code": 0
+  },
+  "sql-media-edge-cases": {
+    "exit_code": 0
+  },
+  "sql-media-blocking": {
+    "exit_code": 0
+  },
+  "sql-media-boundaries": {
+    "exit_code": 0
+  },
+  "sql-media-upgrade": {
+    "exit_code": 0
+  },
+  "sql-media-http": {
+    "exit_code": 0
+  },
+  "dependency-lock-direct": {
+    "exit_code": 0
+  },
+  "dependency-lock-transitive": {
+    "exit_code": 0
+  },
+  "dependency-clean-install": {
+    "exit_code": 0
+  },
+  "dependency-review": {
+    "exit_code": 0
+  },
+  "audit-full": {
+    "exit_code": 0
+  },
+  "audit-production": {
+    "exit_code": 0
+  },
+  "dependency-tree": {
+    "exit_code": 0
+  },
+  "post-deps-lint": {
+    "exit_code": 0
+  },
+  "post-deps-tests": {
+    "exit_code": 0
+  },
+  "post-deps-build": {
+    "exit_code": 0
+  },
+  "production-install-graph": {
+    "exit_code": 0
+  },
+  "final-media-security": {
+    "exit_code": 0
+  },
+  "final-keeps": {
+    "exit_code": 0
+  },
+  "final-keep-library": {
+    "exit_code": 0
+  },
+  "final-media-edge-cases": {
+    "exit_code": 0
+  },
+  "final-media-blocking": {
+    "exit_code": 0
+  },
+  "final-media-boundaries": {
+    "exit_code": 0
+  },
+  "final-media-upgrade": {
+    "exit_code": 0
+  },
+  "final-media-http": {
+    "exit_code": 0
+  },
+  "final-media-expiry": {
+    "exit_code": 0
+  },
+  "media-browser": {
+    "exit_code": 0
+  },
+  "account-browser": {
+    "exit_code": 0
+  },
+  "companion-source-raster-interactions": {
+    "exit_code": 0
+  },
+  "companion-source-calendar": {
+    "exit_code": 0
+  },
+  "companion-source-focus": {
+    "exit_code": 0
+  },
+  "companion-source-keyboard": {
+    "exit_code": 0
+  },
+  "companion-production-raster-interactions": {
+    "exit_code": 0
+  },
+  "companion-production-calendar": {
+    "exit_code": 0
+  },
+  "companion-production-focus": {
+    "exit_code": 0
+  },
+  "companion-production-keyboard": {
+    "exit_code": 0
+  },
+  "focused-account": {
+    "exit_code": 0
+  },
+  "focused-companion": {
+    "exit_code": 0
+  },
+  "workflow-sql": {
+    "exit_code": 0
+  },
+  "precommit-lint": {
+    "exit_code": 0
+  },
+  "precommit-tests": {
+    "exit_code": 0
+  },
+  "precommit-build": {
+    "exit_code": 0
+  },
+  "committed-head-expiry": {
+    "exit_code": 0
+  },
+  "committed-audit-full": {
+    "exit_code": 0
+  },
+  "committed-audit-production": {
+    "exit_code": 0
+  }
+}

@@ -1,0 +1,87 @@
+PASS: eligible accepted follower receives a database claim
+PASS: same live-page lost-ack retry recovers only the same claim
+PASS: new tab and second authenticated device cannot reclaim
+PASS: all frames are authorized within the single session
+PASS: post metadata survives consumption without media paths
+PASS: closing never refunds consumption or permits a frame retry
+PASS: pending and unrelated private-author viewers are denied
+PASS: concurrent same-account independent pages yield exactly one claim
+PASS: different accounts reveal public-author post concurrently and independently
+PASS: expired transport lease does not reset the permanent claim
+PASS: bilateral blocks deny new claims and suspend active delivery
+PASS: revoked login session cannot deliver or recover; new login cannot refund
+PASS: authenticated/anonymous callers cannot invoke privileged claims or write consumption
+PASS: direct Storage SELECT hides once media even from its uploader
+PASS: raw once item paths stay inaccessible while parent metadata stays visible
+PASS: 24-hour posts cannot consume a View Once grant
+{
+  "suite": "local PostgreSQL media authorization",
+  "database": "flicd_local_894e83769ffa405caf44bdf725423244",
+  "checks": 16,
+  "results": [
+    {
+      "name": "eligible accepted follower receives a database claim",
+      "status": "PASS"
+    },
+    {
+      "name": "same live-page lost-ack retry recovers only the same claim",
+      "status": "PASS"
+    },
+    {
+      "name": "new tab and second authenticated device cannot reclaim",
+      "status": "PASS"
+    },
+    {
+      "name": "all frames are authorized within the single session",
+      "status": "PASS"
+    },
+    {
+      "name": "post metadata survives consumption without media paths",
+      "status": "PASS"
+    },
+    {
+      "name": "closing never refunds consumption or permits a frame retry",
+      "status": "PASS"
+    },
+    {
+      "name": "pending and unrelated private-author viewers are denied",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent same-account independent pages yield exactly one claim",
+      "status": "PASS"
+    },
+    {
+      "name": "different accounts reveal public-author post concurrently and independently",
+      "status": "PASS"
+    },
+    {
+      "name": "expired transport lease does not reset the permanent claim",
+      "status": "PASS"
+    },
+    {
+      "name": "bilateral blocks deny new claims and suspend active delivery",
+      "status": "PASS"
+    },
+    {
+      "name": "revoked login session cannot deliver or recover; new login cannot refund",
+      "status": "PASS"
+    },
+    {
+      "name": "authenticated/anonymous callers cannot invoke privileged claims or write consumption",
+      "status": "PASS"
+    },
+    {
+      "name": "direct Storage SELECT hides once media even from its uploader",
+      "status": "PASS"
+    },
+    {
+      "name": "raw once item paths stay inaccessible while parent metadata stays visible",
+      "status": "PASS"
+    },
+    {
+      "name": "24-hour posts cannot consume a View Once grant",
+      "status": "PASS"
+    }
+  ]
+}

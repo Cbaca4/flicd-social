@@ -1,0 +1,7 @@
+PASS: HTTP metadata opening issues zero private byte reads
+PASS: HTTP concurrent pages have one winner; interrupted delivery recovers only same page; wrong device denied; both PNG frames match SHA-256
+PASS: close locks bytes without hiding metadata; only legitimate author retains management access
+PASS: authorized HTTP Keep survives expiry; source deletion denies before bytes are read; actual cleanup worker removes both synthetic objects
+PASS: real source deletion during buffered HTTP download fails the second authorization and returns no media; cleanup then removes originals
+PASS: archived Keep HTTP SHA-256 is unchanged after denied uploader recreation and privileged replacement-object fault injection
+PASS: buffered HTTP delivery rejects a source-location change even when the archived entitlement remains valid

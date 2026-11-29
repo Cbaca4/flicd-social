@@ -1,0 +1,12 @@
+PASS: live-age legacy consumption backfills closed per account; global timestamps do not consume another account
+PASS: unconsumed legacy-age View Once post denies fresh claims without creating permanent consumption
+PASS: eligible viewer receives legitimate retired-to-owner-archive original through same entitlement, never owner privilege
+PASS: wrong archive account/provenance cannot authorize legacy media
+PASS: follower revocation, suspension, wrong account-session pairing and cross-post item delivery denied
+PASS: expired provider-session row denies bytes even before asynchronous Auth row cleanup
+PASS: real source-delete/claim connection race cannot leave a grant or deliver deleted media
+PASS: even the uploader cannot overwrite/remove posted original bytes behind source identity and Keep grants
+PASS: concurrent Keep saves converge on one entitlement; concurrent cleanup workers never share an active lease
+PASS: overlapping anonymous permissive policy cannot open private media
+PASS: overlapping authenticated policy cannot bypass private-author visibility or trusted View Once delivery
+PASS: overlap cannot bypass ordinary expiry, private upload isolation or ownership; legitimate live repeated views, owner archives and unassociated-upload cleanup remain available

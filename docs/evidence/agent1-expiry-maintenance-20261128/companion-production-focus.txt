@@ -1,0 +1,715 @@
+Focus evidence: src\features\companion\visual-tests\runs\focus-browser-yfoF6F
+{
+  "mode": "production CSS",
+  "cases": [
+    {
+      "width": 1440,
+      "preference": "no-preference",
+      "direction": 1,
+      "focused": true,
+      "focusVisible": true,
+      "outline": "rgb(70, 218, 200) solid 3px",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(70, 218, 200)",
+      "outlineOffset": "4px",
+      "boxShadow": "none",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "cyan": "#46dac8",
+      "rect": {
+        "left": 561.453125,
+        "top": 241.5,
+        "right": 657.453125,
+        "bottom": 319.5,
+        "width": 96,
+        "height": 78
+      },
+      "ancestors": [
+        {
+          "tag": "DIV",
+          "className": "companion-walker companion-sit companion-season-none",
+          "rect": {
+            "left": 561.453125,
+            "top": 241.5,
+            "right": 657.453125,
+            "bottom": 319.5,
+            "width": 96,
+            "height": 78
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "companion-zone",
+          "rect": {
+            "left": 476.5,
+            "top": 232.5,
+            "right": 948.5,
+            "bottom": 320.5,
+            "width": 472,
+            "height": 88
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "layout",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "qa-live-stage",
+          "rect": {
+            "left": 462.5,
+            "top": 223.5,
+            "right": 962.5,
+            "bottom": 411.5,
+            "width": 500,
+            "height": 188
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "rect": {
+            "left": 462.5,
+            "top": 175.5,
+            "right": 962.5,
+            "bottom": 1163.8125,
+            "width": 500,
+            "height": 988.3125
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "MAIN",
+          "className": "qa qa-right",
+          "rect": {
+            "left": 52.5,
+            "top": 0,
+            "right": 1372.5,
+            "bottom": 1234.3125,
+            "width": 1320,
+            "height": 1234.3125
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 1425,
+            "bottom": 1234.3125,
+            "width": 1425,
+            "height": 1234.3125
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "BODY",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 1425,
+            "bottom": 1234.3125,
+            "width": 1425,
+            "height": 1234.3125
+          },
+          "overflowX": "hidden",
+          "overflowY": "auto",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "HTML",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 1425,
+            "bottom": 1234.3125,
+            "width": 1425,
+            "height": 1234.3125
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        }
+      ],
+      "matchingRules": [
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/styles.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px;"
+        },
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/styles.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 12px;"
+        },
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/features/companion/Companion.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 12px;"
+        }
+      ],
+      "stylesPrefix": [
+        ":root{--bg:#0e0f12;--surface:#17191e;--elev:#20232a;--card:#252832;--border:#343844;--text:#f2efe8;--muted:#969aa5;--amber:#ffb52e;--cyan:#46dac8;--danger:#ff6868;--dock:#17191ec2}*{box-sizing:border-box}html,body,#root{background:var(--bg);width:100%;min-height:100%;color:var(--text);margin:0}body{font-family:Space Grotesk,sans-serif}button,input{font:inherit}button{cursor:pointer}button:disabled"
+      ],
+      "screenshot": "keyboard-1440-no-preference-1.png"
+    },
+    {
+      "width": 390,
+      "preference": "no-preference",
+      "direction": -1,
+      "focused": true,
+      "focusVisible": true,
+      "outline": "rgb(70, 218, 200) solid 3px",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(70, 218, 200)",
+      "outlineOffset": "4px",
+      "boxShadow": "none",
+      "transform": "matrix(-1, 0, 0, 1, 0, 0)",
+      "cyan": "#46dac8",
+      "rect": {
+        "left": 85.546875,
+        "top": 374.5,
+        "right": 181.546875,
+        "bottom": 448.5,
+        "width": 96,
+        "height": 74
+      },
+      "ancestors": [
+        {
+          "tag": "DIV",
+          "className": "companion-walker companion-sit companion-season-none",
+          "rect": {
+            "left": 85.546875,
+            "top": 374.5,
+            "right": 181.546875,
+            "bottom": 448.5,
+            "width": 96,
+            "height": 74
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "companion-zone",
+          "rect": {
+            "left": 24,
+            "top": 371.5,
+            "right": 366,
+            "bottom": 449.5,
+            "width": 342,
+            "height": 78
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "layout",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "qa-live-stage",
+          "rect": {
+            "left": 12,
+            "top": 333.5,
+            "right": 378,
+            "bottom": 521.5,
+            "width": 366,
+            "height": 188
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "rect": {
+            "left": 12,
+            "top": 285.5,
+            "right": 378,
+            "bottom": 1334.234375,
+            "width": 366,
+            "height": 1048.734375
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "MAIN",
+          "className": "qa qa-right",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 390,
+            "bottom": 1392.734375,
+            "width": 390,
+            "height": 1392.734375
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 390,
+            "bottom": 1392.734375,
+            "width": 390,
+            "height": 1392.734375
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "BODY",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 390,
+            "bottom": 1392.734375,
+            "width": 390,
+            "height": 1392.734375
+          },
+          "overflowX": "hidden",
+          "overflowY": "auto",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "HTML",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 390,
+            "bottom": 1392.734375,
+            "width": 390,
+            "height": 1392.734375
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        }
+      ],
+      "matchingRules": [
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/styles.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px;"
+        },
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/styles.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 12px;"
+        },
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/features/companion/Companion.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 12px;"
+        }
+      ],
+      "stylesPrefix": [
+        ":root{--bg:#0e0f12;--surface:#17191e;--elev:#20232a;--card:#252832;--border:#343844;--text:#f2efe8;--muted:#969aa5;--amber:#ffb52e;--cyan:#46dac8;--danger:#ff6868;--dock:#17191ec2}*{box-sizing:border-box}html,body,#root{background:var(--bg);width:100%;min-height:100%;color:var(--text);margin:0}body{font-family:Space Grotesk,sans-serif}button,input{font:inherit}button{cursor:pointer}button:disabled"
+      ],
+      "screenshot": "keyboard-390-no-preference--1.png"
+    },
+    {
+      "width": 390,
+      "preference": "reduce",
+      "direction": 1,
+      "focused": true,
+      "focusVisible": true,
+      "outline": "rgb(70, 218, 200) solid 3px",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(70, 218, 200)",
+      "outlineOffset": "4px",
+      "boxShadow": "none",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "cyan": "#46dac8",
+      "rect": {
+        "left": 85.546875,
+        "top": 374.5,
+        "right": 181.546875,
+        "bottom": 448.5,
+        "width": 96,
+        "height": 74
+      },
+      "ancestors": [
+        {
+          "tag": "DIV",
+          "className": "companion-walker companion-sit companion-season-none",
+          "rect": {
+            "left": 85.546875,
+            "top": 374.5,
+            "right": 181.546875,
+            "bottom": 448.5,
+            "width": 96,
+            "height": 74
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "companion-zone",
+          "rect": {
+            "left": 24,
+            "top": 371.5,
+            "right": 366,
+            "bottom": 449.5,
+            "width": 342,
+            "height": 78
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "layout",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "qa-live-stage",
+          "rect": {
+            "left": 12,
+            "top": 333.5,
+            "right": 378,
+            "bottom": 521.5,
+            "width": 366,
+            "height": 188
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "rect": {
+            "left": 12,
+            "top": 285.5,
+            "right": 378,
+            "bottom": 1334.234375,
+            "width": 366,
+            "height": 1048.734375
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "MAIN",
+          "className": "qa qa-right",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 390,
+            "bottom": 1392.734375,
+            "width": 390,
+            "height": 1392.734375
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 390,
+            "bottom": 1392.734375,
+            "width": 390,
+            "height": 1392.734375
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "BODY",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 390,
+            "bottom": 1392.734375,
+            "width": 390,
+            "height": 1392.734375
+          },
+          "overflowX": "hidden",
+          "overflowY": "auto",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "HTML",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 390,
+            "bottom": 1392.734375,
+            "width": 390,
+            "height": 1392.734375
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        }
+      ],
+      "matchingRules": [
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/styles.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px;"
+        },
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/styles.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 12px;"
+        },
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/features/companion/Companion.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 12px;"
+        }
+      ],
+      "stylesPrefix": [
+        ":root{--bg:#0e0f12;--surface:#17191e;--elev:#20232a;--card:#252832;--border:#343844;--text:#f2efe8;--muted:#969aa5;--amber:#ffb52e;--cyan:#46dac8;--danger:#ff6868;--dock:#17191ec2}*{box-sizing:border-box}html,body,#root{background:var(--bg);width:100%;min-height:100%;color:var(--text);margin:0}body{font-family:Space Grotesk,sans-serif}button,input{font:inherit}button{cursor:pointer}button:disabled"
+      ],
+      "screenshot": "keyboard-390-reduce-1.png"
+    },
+    {
+      "width": 1440,
+      "preference": "reduce",
+      "direction": -1,
+      "focused": true,
+      "focusVisible": true,
+      "outline": "rgb(70, 218, 200) solid 3px",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(70, 218, 200)",
+      "outlineOffset": "4px",
+      "boxShadow": "none",
+      "transform": "matrix(-1, 0, 0, 1, 0, 0)",
+      "cyan": "#46dac8",
+      "rect": {
+        "left": 561.453125,
+        "top": 241.5,
+        "right": 657.453125,
+        "bottom": 319.5,
+        "width": 96,
+        "height": 78
+      },
+      "ancestors": [
+        {
+          "tag": "DIV",
+          "className": "companion-walker companion-sit companion-season-none",
+          "rect": {
+            "left": 561.453125,
+            "top": 241.5,
+            "right": 657.453125,
+            "bottom": 319.5,
+            "width": 96,
+            "height": 78
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "companion-zone",
+          "rect": {
+            "left": 476.5,
+            "top": 232.5,
+            "right": 948.5,
+            "bottom": 320.5,
+            "width": 472,
+            "height": 88
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "layout",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "qa-live-stage",
+          "rect": {
+            "left": 462.5,
+            "top": 223.5,
+            "right": 962.5,
+            "bottom": 411.5,
+            "width": 500,
+            "height": 188
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "rect": {
+            "left": 462.5,
+            "top": 175.5,
+            "right": 962.5,
+            "bottom": 1163.8125,
+            "width": 500,
+            "height": 988.3125
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "MAIN",
+          "className": "qa qa-right",
+          "rect": {
+            "left": 52.5,
+            "top": 0,
+            "right": 1372.5,
+            "bottom": 1234.3125,
+            "width": 1320,
+            "height": 1234.3125
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 1425,
+            "bottom": 1234.3125,
+            "width": 1425,
+            "height": 1234.3125
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "BODY",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 1425,
+            "bottom": 1234.3125,
+            "width": 1425,
+            "height": 1234.3125
+          },
+          "overflowX": "hidden",
+          "overflowY": "auto",
+          "contain": "none",
+          "clipPath": "none"
+        },
+        {
+          "tag": "HTML",
+          "className": "",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "right": 1425,
+            "bottom": 1234.3125,
+            "width": 1425,
+            "height": 1234.3125
+          },
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "contain": "none",
+          "clipPath": "none"
+        }
+      ],
+      "matchingRules": [
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/styles.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px;"
+        },
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/styles.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 12px;"
+        },
+        {
+          "source": "C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128/src/features/companion/Companion.css",
+          "selector": ".companion-character:focus-visible",
+          "active": true,
+          "css": "outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 12px;"
+        }
+      ],
+      "stylesPrefix": [
+        ":root{--bg:#0e0f12;--surface:#17191e;--elev:#20232a;--card:#252832;--border:#343844;--text:#f2efe8;--muted:#969aa5;--amber:#ffb52e;--cyan:#46dac8;--danger:#ff6868;--dock:#17191ec2}*{box-sizing:border-box}html,body,#root{background:var(--bg);width:100%;min-height:100%;color:var(--text);margin:0}body{font-family:Space Grotesk,sans-serif}button,input{font:inherit}button{cursor:pointer}button:disabled"
+      ],
+      "screenshot": "keyboard-1440-reduce--1.png"
+    }
+  ]
+}
+PASS: 4 native-keyboard focus cases; no application CSS injected

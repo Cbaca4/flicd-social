@@ -1,0 +1,190 @@
+npm notice run flicd@0.1.0 test:security:expiry
+npm notice run node scripts/verify-local-media-expiry.mjs
+PASS dump: live first claim, same-page recovery, closed replay denial and permanent row
+PASS dump: expired unconsumed 25h first claim denied without side effects
+PASS dump: cutoff equality and later deny
+PASS dump: active lease does not survive post deadline (frame, heartbeat, recovery)
+PASS dump: expired metadata RPC and direct dumps RLS hidden from recipient
+PASS dump: once raw item paths and direct Storage remain denied
+PASS dump: author reopen twice and private Archive remain valid after 25h
+PASS roll: live first claim, same-page recovery, closed replay denial and permanent row
+PASS roll: expired unconsumed 25h first claim denied without side effects
+PASS roll: cutoff equality and later deny
+PASS roll: active lease does not survive post deadline (frame, heartbeat, recovery)
+PASS roll: expired metadata RPC and direct dumps RLS hidden from recipient
+PASS roll: once raw item paths and direct Storage remain denied
+PASS roll: author reopen twice and private Archive remain valid after 25h
+PASS archive-backed expired once recipient denied, author still reopens
+PASS ordinary 24h raw media and fresh Keep denied after deadline; owner access survives
+PASS Keep saved before deadline remains private, usable and linkable after expiry
+PASS same-account independent concurrent pages still yield exactly one claim
+PASS follower revocation and bilateral blocks still deny active frame
+PASS gateway rejects expired first claim and rechecks expiry after buffered storage read
+PASS claim started before expiry but blocked on post lock cannot be granted after deadline
+PASS claim return revalidates an actor whose session expires during a post lock wait
+PASS denied recovery after a claim-row lock preserves the previously accepted claim and view
+PASS forward migration preserves function ACLs and accepted claims; missing marker rolls back
+{
+  "suite": "local media expiry",
+  "checks": 24,
+  "passed": 24,
+  "failed": 0,
+  "results": [
+    {
+      "name": "dump: live first claim, same-page recovery, closed replay denial and permanent row",
+      "status": "PASS",
+      "milliseconds": 437,
+      "evidence": {
+        "claim_status": "claimed",
+        "recovery_status": "recovered",
+        "permanent_claims": 1
+      }
+    },
+    {
+      "name": "dump: expired unconsumed 25h first claim denied without side effects",
+      "status": "PASS",
+      "milliseconds": 440,
+      "evidence": {
+        "error": "ERROR:  media_forbidden\r\nCONTEXT:  PL/pgSQL function public.media_claim_view_once(jsonb) line 9 at RAISE",
+        "claims_after": "0"
+      }
+    },
+    {
+      "name": "dump: cutoff equality and later deny",
+      "status": "PASS",
+      "milliseconds": 248
+    },
+    {
+      "name": "dump: active lease does not survive post deadline (frame, heartbeat, recovery)",
+      "status": "PASS",
+      "milliseconds": 427,
+      "evidence": {
+        "transport_lease_still_live": true,
+        "permanent_claims": 1
+      }
+    },
+    {
+      "name": "dump: expired metadata RPC and direct dumps RLS hidden from recipient",
+      "status": "PASS",
+      "milliseconds": 291
+    },
+    {
+      "name": "dump: once raw item paths and direct Storage remain denied",
+      "status": "PASS",
+      "milliseconds": 429
+    },
+    {
+      "name": "dump: author reopen twice and private Archive remain valid after 25h",
+      "status": "PASS",
+      "milliseconds": 543
+    },
+    {
+      "name": "roll: live first claim, same-page recovery, closed replay denial and permanent row",
+      "status": "PASS",
+      "milliseconds": 438,
+      "evidence": {
+        "claim_status": "claimed",
+        "recovery_status": "recovered",
+        "permanent_claims": 1
+      }
+    },
+    {
+      "name": "roll: expired unconsumed 25h first claim denied without side effects",
+      "status": "PASS",
+      "milliseconds": 337,
+      "evidence": {
+        "error": "ERROR:  media_forbidden\r\nCONTEXT:  PL/pgSQL function public.media_claim_view_once(jsonb) line 9 at RAISE",
+        "claims_after": "0"
+      }
+    },
+    {
+      "name": "roll: cutoff equality and later deny",
+      "status": "PASS",
+      "milliseconds": 252
+    },
+    {
+      "name": "roll: active lease does not survive post deadline (frame, heartbeat, recovery)",
+      "status": "PASS",
+      "milliseconds": 524,
+      "evidence": {
+        "transport_lease_still_live": true,
+        "permanent_claims": 1
+      }
+    },
+    {
+      "name": "roll: expired metadata RPC and direct dumps RLS hidden from recipient",
+      "status": "PASS",
+      "milliseconds": 265
+    },
+    {
+      "name": "roll: once raw item paths and direct Storage remain denied",
+      "status": "PASS",
+      "milliseconds": 481
+    },
+    {
+      "name": "roll: author reopen twice and private Archive remain valid after 25h",
+      "status": "PASS",
+      "milliseconds": 497
+    },
+    {
+      "name": "archive-backed expired once recipient denied, author still reopens",
+      "status": "PASS",
+      "milliseconds": 1817,
+      "evidence": {
+        "archive_backed_source": true,
+        "author_bucket": "flicd-archive"
+      }
+    },
+    {
+      "name": "ordinary 24h raw media and fresh Keep denied after deadline; owner access survives",
+      "status": "PASS",
+      "milliseconds": 513
+    },
+    {
+      "name": "Keep saved before deadline remains private, usable and linkable after expiry",
+      "status": "PASS",
+      "milliseconds": 697
+    },
+    {
+      "name": "same-account independent concurrent pages still yield exactly one claim",
+      "status": "PASS",
+      "milliseconds": 337
+    },
+    {
+      "name": "follower revocation and bilateral blocks still deny active frame",
+      "status": "PASS",
+      "milliseconds": 392
+    },
+    {
+      "name": "gateway rejects expired first claim and rechecks expiry after buffered storage read",
+      "status": "PASS",
+      "milliseconds": 558
+    },
+    {
+      "name": "claim started before expiry but blocked on post lock cannot be granted after deadline",
+      "status": "PASS",
+      "milliseconds": 3360,
+      "evidence": {
+        "live_before_lock_wait": true,
+        "expired_at_return": true,
+        "claims_after": "0",
+        "views_after": "0"
+      }
+    },
+    {
+      "name": "claim return revalidates an actor whose session expires during a post lock wait",
+      "status": "PASS",
+      "milliseconds": 3400
+    },
+    {
+      "name": "denied recovery after a claim-row lock preserves the previously accepted claim and view",
+      "status": "PASS",
+      "milliseconds": 3383
+    },
+    {
+      "name": "forward migration preserves function ACLs and accepted claims; missing marker rolls back",
+      "status": "PASS",
+      "milliseconds": 1581
+    }
+  ]
+}

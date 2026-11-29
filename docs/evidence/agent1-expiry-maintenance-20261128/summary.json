@@ -1,0 +1,45 @@
+{
+  "baseline": "a7bcdc603fc05fd900de803dbc0eb57ed3092e11",
+  "review_source_head": "0722721636a8935b8ff03c4fe319fa9d07c4ac66",
+  "review_input": {
+    "manifest_sha256": "b80c1ba62bcfb95a0cfc4df36e5029073af72114ad81a9b238d04276cfae7483",
+    "report_sha256": "0becffc40f2c534b1480c39e85f4e2e107b113bfb13aea833865b993394ac981",
+    "verified_artifacts": 106
+  },
+  "source_git_blob_sha256": {
+    ".github/workflows/security-integration.yml": "7c260123be38ddd8890ad32946652f5bde6da7a4acb4dbb92ba4ee096491f075",
+    "package-lock.json": "1ca60c9b7b8af4dd85ee645927de680e0cfd45af6a6c013785aa061370c1b625",
+    "package.json": "890b024441138a91fa323451836bfe4d11a05fdfd0f567934b1fcc14da6b54d0",
+    "scripts/verify-local-media-edge-cases.mjs": "bbab56a3734380d356d03d050832e0d63cfae2fcbd86fa76edb99e4f026b1836",
+    "scripts/verify-local-media-expiry.mjs": "f411aec07aa47afc1c87d755a798a2e63fa20e70a09e05e6ef121f594e65e8d5",
+    "scripts/verify-local-media-security.mjs": "aa31ce37b9aa7a4ee04bcb716968f47f6e0d96f01314587e83d88cc164bb31a6",
+    "scripts/verify-local-media-upgrade.mjs": "561570ac014e51fb8bcf141eddfb6b5992e8037163a4af624c012e2422fee996",
+    "scripts/verify-media-migration-artifacts.mjs": "0e77da860ca9074def921e1609dd3fc64a2bb775f99ef3c5144b743788337fe8",
+    "supabase/migrations/20261129010000_enforce_private_media_post_lifetime.sql": "1feb4cfff87764693625fbcc55d718f2ed4b7dd2ca70812827d0385687732e23",
+    "tests/security/mediaExpiryMigration.test.js": "860a81e90af94420e217343ea2bd81918df0327526ca3756f012caaa8b96b7f1",
+    "tests/security/mediaMigrationArtifacts.test.js": "c1237b59d5d022f6ef9b19637436874436750e32b3992520987bf4422d0e90be"
+  },
+  "expiry_red": {
+    "checks": 21,
+    "passed": 9,
+    "failed": 12
+  },
+  "expiry_green": {
+    "checks": 24,
+    "passed": 24,
+    "failed": 0
+  },
+  "full_tests": {
+    "passed": 681,
+    "files": 100
+  },
+  "runtime_versions_unchanged": true,
+  "production_tooling_absent": true,
+  "audit_known_vulnerabilities": 0,
+  "fixture_databases_remaining": 0,
+  "owned_fixed_ports_closed": true,
+  "independent_integrated_head_approval": "PENDING",
+  "hosted_schema_parity": "NOT RUN",
+  "two_account_live_staging": "NOT RUN",
+  "linux_hosted_ci": "NOT RUN"
+}

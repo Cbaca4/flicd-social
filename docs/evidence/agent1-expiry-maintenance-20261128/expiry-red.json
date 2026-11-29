@@ -1,0 +1,135 @@
+{
+  "suite": "local media expiry",
+  "checks": 21,
+  "passed": 9,
+  "failed": 12,
+  "results": [
+    {
+      "name": "dump: live first claim, same-page recovery, closed replay denial and permanent row",
+      "status": "PASS",
+      "milliseconds": 429,
+      "evidence": {
+        "claim_status": "claimed",
+        "recovery_status": "recovered",
+        "permanent_claims": 1
+      }
+    },
+    {
+      "name": "dump: expired unconsumed 25h first claim denied without side effects",
+      "status": "FAIL",
+      "milliseconds": 295,
+      "error": "{\"unexpected_grant_status\":\"claimed\",\"claims_after\":\"1\"}"
+    },
+    {
+      "name": "dump: cutoff equality and later deny",
+      "status": "FAIL",
+      "milliseconds": 215,
+      "error": "Missing expected rejection."
+    },
+    {
+      "name": "dump: active lease does not survive post deadline (frame, heartbeat, recovery)",
+      "status": "FAIL",
+      "milliseconds": 404,
+      "error": "Missing expected rejection."
+    },
+    {
+      "name": "dump: expired metadata RPC and direct dumps RLS hidden from recipient",
+      "status": "FAIL",
+      "milliseconds": 210,
+      "error": "Missing expected rejection."
+    },
+    {
+      "name": "dump: once raw item paths and direct Storage remain denied",
+      "status": "PASS",
+      "milliseconds": 434
+    },
+    {
+      "name": "dump: author reopen twice and private Archive remain valid after 25h",
+      "status": "PASS",
+      "milliseconds": 469
+    },
+    {
+      "name": "roll: live first claim, same-page recovery, closed replay denial and permanent row",
+      "status": "PASS",
+      "milliseconds": 522,
+      "evidence": {
+        "claim_status": "claimed",
+        "recovery_status": "recovered",
+        "permanent_claims": 1
+      }
+    },
+    {
+      "name": "roll: expired unconsumed 25h first claim denied without side effects",
+      "status": "FAIL",
+      "milliseconds": 276,
+      "error": "{\"unexpected_grant_status\":\"claimed\",\"claims_after\":\"1\"}"
+    },
+    {
+      "name": "roll: cutoff equality and later deny",
+      "status": "FAIL",
+      "milliseconds": 217,
+      "error": "Missing expected rejection."
+    },
+    {
+      "name": "roll: active lease does not survive post deadline (frame, heartbeat, recovery)",
+      "status": "FAIL",
+      "milliseconds": 296,
+      "error": "Missing expected rejection."
+    },
+    {
+      "name": "roll: expired metadata RPC and direct dumps RLS hidden from recipient",
+      "status": "FAIL",
+      "milliseconds": 225,
+      "error": "Missing expected rejection."
+    },
+    {
+      "name": "roll: once raw item paths and direct Storage remain denied",
+      "status": "PASS",
+      "milliseconds": 471
+    },
+    {
+      "name": "roll: author reopen twice and private Archive remain valid after 25h",
+      "status": "PASS",
+      "milliseconds": 457
+    },
+    {
+      "name": "archive-backed expired once recipient denied, author still reopens",
+      "status": "FAIL",
+      "milliseconds": 1980,
+      "error": "Missing expected rejection."
+    },
+    {
+      "name": "ordinary 24h raw media and fresh Keep denied after deadline; owner access survives",
+      "status": "FAIL",
+      "milliseconds": 428,
+      "error": "Missing expected rejection."
+    },
+    {
+      "name": "Keep saved before deadline remains private, usable and linkable after expiry",
+      "status": "PASS",
+      "milliseconds": 689
+    },
+    {
+      "name": "same-account independent concurrent pages still yield exactly one claim",
+      "status": "PASS",
+      "milliseconds": 249
+    },
+    {
+      "name": "follower revocation and bilateral blocks still deny active frame",
+      "status": "PASS",
+      "milliseconds": 488
+    },
+    {
+      "name": "gateway rejects expired first claim and rechecks expiry after buffered storage read",
+      "status": "FAIL",
+      "milliseconds": 322,
+      "error": "Expected values to be strictly equal:\n\n200 !== 403\n"
+    },
+    {
+      "name": "claim started before expiry but blocked on post lock cannot be granted after deadline",
+      "status": "FAIL",
+      "milliseconds": 3448,
+      "error": "{\"unexpected_grant\":\"claimed\",\"post_expired\":true,\"claims\":\"1\"}"
+    }
+  ]
+}

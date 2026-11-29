@@ -1,0 +1,19 @@
+{
+  "output": "src\\features\\companion\\visual-tests\\runs\\browser-FE4Rg8",
+  "cases": 264,
+  "checks": [
+    "Approved prototype evidence and original body sheet hashes unchanged",
+    "264/264 unique costume/season/frame rasters: generated sheet equality, torso containment, protected ear/eye/muzzle/feet, sharp clothing edges",
+    "36/36 approved Superhero/Santa/Witch reference frames match pixel-for-pixel; Everyday neutral art is unchanged",
+    "Both directions and mobile gallery/actual Settings captured without horizontal document overflow"
+  ],
+  "screenshots": [
+    "legacy-vs-integrated-right.png",
+    "legacy-vs-integrated-left.png",
+    "all-costumes-right.png",
+    "all-costumes-left.png",
+    "settings-mobile.png",
+    "settings-320px.png",
+    "settings-mobile-reduced-motion.png"
+  ]
+}
