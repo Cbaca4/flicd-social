@@ -1,0 +1,312 @@
+{
+  "12": {
+    "baseRefName": "security/privacy-hardening-staging",
+    "baseRefOid": "6ed8980b3d8821806b8ea05a2b84933525925c02",
+    "body": "## Reviewed publication\n119-path Security remediation against the agreed security base.\nNo excluded evidence, environment files, dependencies or unrelated source changes are included.\nSecurity tree: `a0ee3672817e2443f8dfbd1d80267d8261bcefef`. Combined tree: `d1b1de55fd3a4d4e6b6ae1ae36f030f6d67f5cab`.\n\n## Independent review evidence (operator-local archives)\n- [Combined pre-push report](file:///C:/Users/Baco/AppData/Local/hermes/reviews/agent3-combined-prepush-20261111/report.txt)\n- [Narrow whitespace approval](file:///C:/Users/Baco/AppData/Local/hermes/reviews/agent3-whitespace-exception-20261111/report.txt)\n- [Forensic reconciliation and safe verification](file:///C:/Users/Baco/AppData/Local/hermes/reviews/agent3-evidence-reconciliation-20261111/report.txt)\n- Reconciliation manifest SHA-256: `d3a764e38aafa4a321eb149defe11f520701d187c634d53340620faa794f0de9`.\nThese reports remain local, not uploaded as excluded PR files. The historical inspection.json mismatch is retained and specifically reconciled; it was not repaired or hidden.\n\n## Verification\n- Exact staged/committed path inventories, canonical SHA-256, Git blobs, parent relationships and trees verified.\n- Unchanged Security whitespace check PASS; pinned isolated `safe-check.py` PASS. Only the two byte-identical approved fixtures receive the hash-bound process-local blank-at-EOL exception.\n- Agent 3 independently tested the combined canonical candidate: 605 tests / 93 files, Security subset 203 / 22, Companion subset 128 / 11, lint/build, eight local PostgreSQL/HTTP suites and browser matrices.\n- Those broad local suites were not rerun during publication. Hosted CI for these new commits must be checked separately; it is not assumed green.\n- The SQL workflow is path-filtered: expected on Security; Companion-only paths do not trigger it. No workflow dispatch or definition change is included.\n\n## Review and activation boundaries\nDRAFT: human review and exact-commit hosted checks remain required. Existing draft pull request 11 is unchanged. No merge, auto-merge, deployment, hosted Supabase operation, migration application, real-media cutover or Internet-facing gateway activation is authorized.\nProvider/production behavior, real media, physical devices, other browser engines and comprehensive accessibility remain unverified. The gateway deployment prohibition remains in [the deployment contract](https://github.com/Cbaca4/flicd-social/blob/e2129c604af78654c5d6851c3a7c82cdbd015388/docs/media-gateway-deployment-contract.md).",
+    "comments": [],
+    "headRefName": "review/security-privacy-round3",
+    "headRefOid": "e2129c604af78654c5d6851c3a7c82cdbd015388",
+    "isDraft": true,
+    "mergeStateStatus": "CLEAN",
+    "number": 12,
+    "reviews": [],
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-11T21:04:56Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/43099894895/job/130787723293",
+        "name": "Synthetic PostgreSQL RLS regression",
+        "startedAt": "2026-11-11T21:04:14Z",
+        "status": "COMPLETED",
+        "workflowName": "Staging privacy SQL policies"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-11T21:06:00Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/43099894962/job/130787722777",
+        "name": "Install, lint, test, build",
+        "startedAt": "2026-11-11T21:04:14Z",
+        "status": "COMPLETED",
+        "workflowName": "flicd verification"
+      }
+    ],
+    "title": "Security: reviewed privacy, account-lifetime and Board cancellation remediation",
+    "url": "https://github.com/Cbaca4/flicd-social/pull/12"
+  },
+  "13": {
+    "baseRefName": "review/security-privacy-round3",
+    "baseRefOid": "e2129c604af78654c5d6851c3a7c82cdbd015388",
+    "body": "## Reviewed publication\n46-path Companion delta, stacked directly on Security commit `e2129c604af78654c5d6851c3a7c82cdbd015388`.\nNo excluded evidence, environment files, dependencies or unrelated source changes are included.\nSecurity tree: `a0ee3672817e2443f8dfbd1d80267d8261bcefef`. Combined tree: `d1b1de55fd3a4d4e6b6ae1ae36f030f6d67f5cab`.\n\n## Independent review evidence (operator-local archives)\n- [Combined pre-push report](file:///C:/Users/Baco/AppData/Local/hermes/reviews/agent3-combined-prepush-20261111/report.txt)\n- [Narrow whitespace approval](file:///C:/Users/Baco/AppData/Local/hermes/reviews/agent3-whitespace-exception-20261111/report.txt)\n- [Forensic reconciliation and safe verification](file:///C:/Users/Baco/AppData/Local/hermes/reviews/agent3-evidence-reconciliation-20261111/report.txt)\n- Reconciliation manifest SHA-256: `d3a764e38aafa4a321eb149defe11f520701d187c634d53340620faa794f0de9`.\nThese reports remain local, not uploaded as excluded PR files. The historical inspection.json mismatch is retained and specifically reconciled; it was not repaired or hidden.\n\n## Verification\n- Exact staged/committed path inventories, canonical SHA-256, Git blobs, parent relationships and trees verified.\n- Unchanged Security whitespace check PASS; pinned isolated `safe-check.py` PASS. Only the two byte-identical approved fixtures receive the hash-bound process-local blank-at-EOL exception.\n- Agent 3 independently tested the combined canonical candidate: 605 tests / 93 files, Security subset 203 / 22, Companion subset 128 / 11, lint/build, eight local PostgreSQL/HTTP suites and browser matrices.\n- Those broad local suites were not rerun during publication. Hosted CI for these new commits must be checked separately; it is not assumed green.\n- The SQL workflow is path-filtered: expected on Security; Companion-only paths do not trigger it. No workflow dispatch or definition change is included.\n\n## Review and activation boundaries\nDRAFT: human review and exact-commit hosted checks remain required. Existing draft pull request 11 is unchanged. No merge, auto-merge, deployment, hosted Supabase operation, migration application, real-media cutover or Internet-facing gateway activation is authorized.\nProvider/production behavior, real media, physical devices, other browser engines and comprehensive accessibility remain unverified. The gateway deployment prohibition remains in [the deployment contract](https://github.com/Cbaca4/flicd-social/blob/e2129c604af78654c5d6851c3a7c82cdbd015388/docs/media-gateway-deployment-contract.md).",
+    "comments": [],
+    "headRefName": "review/companion-on-security",
+    "headRefOid": "b1d03508d4bb1326e8f29df98ea2b8fe0453c36a",
+    "isDraft": true,
+    "mergeStateStatus": "CLEAN",
+    "number": 13,
+    "reviews": [],
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-11T21:05:56Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/43099907969/job/130787778887",
+        "name": "Install, lint, test, build",
+        "startedAt": "2026-11-11T21:04:19Z",
+        "status": "COMPLETED",
+        "workflowName": "flicd verification"
+      }
+    ],
+    "title": "Companion: reviewed fitted sprite and AppShell integration",
+    "url": "https://github.com/Cbaca4/flicd-social/pull/13"
+  },
+  "26": {
+    "baseRefName": "fix/once-expiry-and-owner-delivery-20261118",
+    "baseRefOid": "072d2336ab9fda147268238847fd16699ed48c4b",
+    "body": "## Profile 2.0 \u2014 implementation\n\nThis is a staged UI redesign based on the approved cinematic mockup. All changes are on `feature/immersive-hybrid-profile`, based on `fix/once-expiry-and-owner-delivery-20261118`. No deployment or merge to main.\n\n### Implemented\n- Removed **Profile Studio** card from the profile; Settings > Profile Studio continues to work, including cropping, background image/video and all existing customization.\n- Immersive responsive owner header with selected background visible through a readable translucent scrim, avatar, identity, biography, five stats (active Dumps, active Rolls, Boards, Followers, Following), On Repeat, and edit/notification actions.\n- Three accessible content tabs: **Dumps / Rolls / Boards**.\n- Featured pinned Board chips above the Dumps/Rolls photo gallery, with existing Board opening/navigation preserved.\n- Three-column media gallery for **authorized active owner posts**. Normal 24-hour posts resolve thumbnails through the existing feed media resolver. **View-once thumbnails never load media bytes** (explicit eye placeholder); opening a tile uses the existing viewer without any gateway bypass.\n- Expired posts removed from gallery at the next deadline, without one-second polling. Profile refresh visibility also rechecks expiry.\n- Adaptive accent sampler for supported background photos with brand-color fallback for videos/CORS-restricted images, applied to decorative glows only. Opt-out toggle persists in Profile Studio.\n- Responsive CSS isolated to owner profile; no schema migrations or changes to Auth, RLS, feed/API, expiry cleanup, gateway or Board mutations.\n\n### Automated validation\n- [x] Added profile/UI/theme tests for navigation, owner isolation, once privacy, signed media preview/fallback, expiration, custom backgrounds and pinned Boards\n- [x] **Latest commit**: CI lint, 206 account/security regression tests, 641 full-suite tests across 95 files and production build \u2014 passed\n- [x] Latest synthetic SQL/privacy integration checks \u2014 passed\n\n### Remaining real-device validation before merge\n- [ ] Compare actual profile rendering against mockup at 320px, 390px and desktop sizes\n- [ ] Verify Settings > Profile Studio save/persist background photo/video and optional custom hero media\n- [ ] Verify On Repeat play/pause/catalog and Boards navigation/pinning with a signed-in staging account\n- [ ] Verify normal thumbnails after media URL expiration, and view-once creator open/retry/expiry through the live staging gateway\n- [ ] Confirm account switching, unread notifications and keyboard/screen-reader behavior\n\nThis is **not merged or deployed**. Passing automated CI does not substitute for testing against the user's local media gateway and real staging accounts.\n### Pixel-parity refinement \u2014 reference image\n- Added `CinematicReference.css` to closely reproduce the supplied mobile mockup: edge-to-edge background, top wordmark/actions, circular crowned avatar, five equal statistics, glass music player with timeline, following/edit/share pills, underlined tabs, three pinned-board chips, edge-to-edge 3-column thumbnails and floating dark navigation dock.\n- The screen uses **real profile media, music, Boards, posts and counts** rather than screenshot-only dummy content. Consequently the exact sunset artwork, mockup sample photos, track artwork and sample numbers are **not embedded or fabricated**; they depend on the member's saved media and content.\n- CSS has responsive widths and reduced-motion behavior. Pixel-perfect visual comparison still requires a live browser screenshot at target viewport widths; this cannot be claimed from CI alone.\n- Preserves custom hero media set in Profile Studio and wires the top back action to Home.\n- **Final follow-up CI verified** at commit 3a6f9bc3: all 649 tests, account/security selection, lint and build passed.\n\n### Follow-up: owner actions, ephemeral gallery, compact music and global Color Studio\n- Removed the redundant owner-only Following action; the existing following **statistic** still opens the relationship list.\n- Dumps and Rolls remain **active-only**, with strict owner ID, expiry and view-once-thumbnail checks; expired posts remain in the separate private Archive and Boards are deliberately pinned.\n- Preserved the existing on-demand **On Repeat** bottom-sheet picker (closed by default, Escape/backdrop/close, closes after selection/removal, no search until opened).\n- Added **Settings \u2192 Color Studio**, with a live preview, hue/intensity, dark/light modes, reset, explicit enable/disable and account-scoped save through the existing RLS-protected `profiles.profile_theme` JSON. AppShell applies CSS custom properties across app surfaces; no shared localStorage or new database policy required. Custom hues do not tint media.\n- Added tests for owner controls, Color Studio save callback, hue sanitization and 4.5:1 contrast selection. CI must pass on the final commit before merge.\n- Still **draft** pending real signed-in browser/device validation (including color persistence after reload and account switching).\n\n### Mobile polish + global hue coverage (follow-up)\n- Global hue now controls the **cinematic On Repeat purple glass, floating navigation dock, capture button, profile gallery, accent tabs and app-wide cards/screens**. User media stays untouched. Added a theme continuity test across Home/Profile.\n- Streamlined Profile Studio: removed obsolete **Sections reorder**, per-component fill/border/accent pickers, button-color controls and global roundness; preserved the **main background image/video uploader, crop controls and dedicated profile-header photo**.\n- Discovery now opens the **Explore** grid directly instead of gating the navigation behind People suggestions.\n- Home feed no longer blocks on expired-archive synchronization; expired posts remain filtered independently by the feed API. Archive sync still runs with captured account scope in the background.\n- **Not yet confirmed on a real phone or against the user's live Supabase instance**. Need browser/device QA and any actual Home/Explore network error details before claiming all loading bugs fixed.\n",
+    "comments": [],
+    "headRefName": "feature/immersive-hybrid-profile",
+    "headRefOid": "13f983d0777a9d5f41c5652c03cb170c4c46eec9",
+    "isDraft": true,
+    "mergeStateStatus": "UNSTABLE",
+    "number": 26,
+    "reviews": [],
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-19T07:52:50Z",
+        "conclusion": "FAILURE",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/44482825832/job/135418964251",
+        "name": "Install, lint, test, build",
+        "startedAt": "2026-11-19T07:51:28Z",
+        "status": "COMPLETED",
+        "workflowName": "flicd verification"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-19T07:52:03Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/44482825837/job/135418942446",
+        "name": "Synthetic PostgreSQL RLS regression",
+        "startedAt": "2026-11-19T07:51:25Z",
+        "status": "COMPLETED",
+        "workflowName": "Staging privacy SQL policies"
+      }
+    ],
+    "title": "Profile 2.0: immersive hybrid UI, photo gallery, adaptive palette and Settings-only Studio",
+    "url": "https://github.com/Cbaca4/flicd-social/pull/26"
+  },
+  "27": {
+    "baseRefName": "feature/immersive-hybrid-profile",
+    "baseRefOid": "13f983d0777a9d5f41c5652c03cb170c4c46eec9",
+    "body": "## Release audit remediation \u2014 green technical integration (not launch approval)\n\n**Base:** Profile 2.0 PR #26 at `13f983d`; **head:** `5d83adf49e4698afd7a791e2a47529e61a37e203`. This is an independent review branch, not a merge of the active Profile branch or a production deployment.\n\n### Fixed and regression-tested\n- Critical Home feed `savedDumps is not defined` regression caused by literal `\\\\n` swallowing the feed loader.\n- Profile Studio regression tests updated for intentional removal of Sections and Global roundness; background framing and separate profile-header media remain covered.\n- Onboarding now **preserves chosen usernames** instead of upserting fallback names into existing profiles.\n- People search avoids interpolating input into the PostgREST `.or()` expression and escapes LIKE wildcard characters.\n- Explore now expires View Once cards after 24 hours like Home, direct post lookup, and Profile 2.0 gallery.\n- Integrated creator-only View Once **app-generation auth** from PR #25 into the cinematic Profile 2.0 branch, with stale generation and React StrictMode tests.\n- Signup with email confirmation no longer claims to log in without a session. Added password-reset email request and verified `PASSWORD_RECOVERY` new-password UI with tests.\n- Added `docs/release-readiness-2026-11-22.md`, preserving all 25 store-readiness requirements and remaining blockers.\n\n### Verified against this exact head\n- **flicd verification:** SUCCESS \u2014 [run #45046770974](https://github.com/Cbaca4/flicd-social/actions/runs/45046770974). Lint, targeted **209/209** account/security tests, full **662/662 tests across 99 files**, production Vite build.\n- **Staging privacy SQL policies:** SUCCESS \u2014 [run #45046771005](https://github.com/Cbaca4/flicd-social/actions/runs/45046771005).\n- The original audit had **21 failed** full-suite tests at `13f983d`. At this branch head, **0 failed**. The earlier broken feed is repaired in code; live authenticated browser behavior still needs validation.\n\n### Still blocked before public launch\nIndependent follow policy and end-to-end privacy review, View Once owner/recipient and server-side 24-hour authority/cleanup, hosted private-media gateway ingress/egress controls, UGC moderation operations, account/data deletion, approved Terms/Privacy/child-safety/support pages, signed native iOS/Android builds, physical device QA, music/GIF rights, and Apple/Google developer console submissions. Supabase auth recovery redirect allowlist must be configured and tested. **Do not expose localhost gateway on the Internet.**\n\nNo production DB writes, merge into main, media deletions, native signing or store submissions. Keep draft pending staging QA and separate security approval.",
+    "comments": [],
+    "headRefName": "fix/release-gate-profile-feed-20261122",
+    "headRefOid": "5d83adf49e4698afd7a791e2a47529e61a37e203",
+    "isDraft": true,
+    "mergeStateStatus": "CLEAN",
+    "number": 27,
+    "reviews": [],
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-22T16:59:08Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/45046771005/job/137282993645",
+        "name": "Synthetic PostgreSQL RLS regression",
+        "startedAt": "2026-11-22T16:58:25Z",
+        "status": "COMPLETED",
+        "workflowName": "Staging privacy SQL policies"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-22T16:59:45Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/45046770974/job/137283064923",
+        "name": "Install, lint, test, build",
+        "startedAt": "2026-11-22T16:58:42Z",
+        "status": "COMPLETED",
+        "workflowName": "flicd verification"
+      }
+    ],
+    "title": "Release gate: restore feed and verify Profile 2.0 before integration",
+    "url": "https://github.com/Cbaca4/flicd-social/pull/27"
+  },
+  "28": {
+    "baseRefName": "fix/release-gate-profile-feed-20261122",
+    "baseRefOid": "5d83adf49e4698afd7a791e2a47529e61a37e203",
+    "body": "## Live staging report\nThe newly created View Once Dump appears in Profile 2.0 but the creator cannot view the image; the second-account View Once and private-account security checks passed. The original PNG exists in the **private** staging storage bucket, its source binding is present, it is not tombstoned, and a read-only call to the database's owner authorization function succeeds using an existing staging session. The recent Supabase request window contained no owner-frame RPC entries, so the browser/localhost gateway must be inspected before assigning a root cause.\n\nThere is currently **one active Dump younger than 24 hours**, in the `main` space; the other 33 Dump records exceed the active feed lifetime. Home's active-space filter means selecting another space can look empty even when Profile shows the new `main` post.\n\n## Changes in this PR\n- Creator viewer displays **Loading original photo\u2026**, and a 15-second bounded timeout closes the authorized media page, revokes URLs and exposes **Retry photo** rather than hanging blank.\n- Browser-level image decode failure gives a safe error and retry; successful authorized fresh blob URL displays normally.\n- Home empty state identifies the selected space, current 24-hour window, and offers **Switch spaces** if posts exist in other spaces.\n- Owner-only recovery does not add any recipient View Once claim, signed media URLs, browser Storage bypass, or RLS exception.\n- Regression tests cover pending/hung creator delivery, browser decode failure, retry, no claim, and empty-space navigation.\n\n## Verified at head `e9c96e95ecdf218d2ce02166d9edfb9be843f2d0`\n- [flicd verification \u2014 SUCCESS](https://github.com/Cbaca4/flicd-social/actions/runs/45049270912): lint, **209/209 focused account/security tests**, **665/665 full tests across 99 files**, Vite production build.\n- [Staging privacy SQL policies \u2014 SUCCESS](https://github.com/Cbaca4/flicd-social/actions/runs/45049270910).\n\n**Still blocked:** Exact live creator delivery failure not yet established. Retest the existing new View Once post with browser message + localhost gateway `owner/frame HTTP` status. No production deployment, staging data deletion, merges or public gateway exposure. Stacked on green PR #27.",
+    "comments": [],
+    "headRefName": "fix/owner-view-loading-and-space-clarity-20261122",
+    "headRefOid": "e9c96e95ecdf218d2ce02166d9edfb9be843f2d0",
+    "isDraft": true,
+    "mergeStateStatus": "CLEAN",
+    "number": 28,
+    "reviews": [],
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-22T17:25:14Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/45049270910/job/137290565354",
+        "name": "Synthetic PostgreSQL RLS regression",
+        "startedAt": "2026-11-22T17:24:30Z",
+        "status": "COMPLETED",
+        "workflowName": "Staging privacy SQL policies"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-22T17:25:36Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/45049270912/job/137290565628",
+        "name": "Install, lint, test, build",
+        "startedAt": "2026-11-22T17:24:31Z",
+        "status": "COMPLETED",
+        "workflowName": "flicd verification"
+      }
+    ],
+    "title": "View Once: diagnose stalled creator photos and clarify empty space feeds",
+    "url": "https://github.com/Cbaca4/flicd-social/pull/28"
+  },
+  "29": {
+    "baseRefName": "fix/owner-view-loading-and-space-clarity-20261122",
+    "baseRefOid": "e9c96e95ecdf218d2ce02166d9edfb9be843f2d0",
+    "body": "## Confirmed staging root cause \u2014 November 25\nNew View Once originals exist, have persisted UUIDs, and are authorized for their creators; they are not missing from Storage. The staging RLS policy **`Once item paths require trusted delivery` is RESTRICTIVE** (`polpermissive=false`) and denies all ordinary `dump_items` SELECT for `expiry='once'`, including the owner. `getFeedDumps` includes the post but nested `dump_items` is empty. `createOwnerSession` previously required those hidden IDs and threw `Valid original photo identities are required` before any gateway request.\n\n## Secure fix\n- Keep the restrictive SQL policy unchanged: do NOT disclose View Once image paths/storage URLs or weaken RLS.\n- When creator feed data has no usable item IDs, the owner media session uses the existing authenticated **POST `/media/post`** gateway route, passing the original Dump UUID and app-generation auth context. That route is backed by `media_post_metadata`, which verifies session and post visibility and returns only ID/position/note metadata.\n- Validate the returned Dump ID, owner user ID, `expiry='once'`, unique UUID item IDs, and positions *before* dispatching any `owner/frame` request.\n- Close/invalidation checks guard the metadata-to-media transition; all image bytes still require `owner/frame` ownership and session checks. No View Once claim, no public Storage access, no fallback to signed URLs.\n- Populate the creator viewer's item descriptors from the server response so even multi-frame View Once posts render after the feed's `dump_items` are removed by RLS.\n- Add unit and React regression tests for RLS-hidden IDs, owner-only metadata, malformed/wrong-owner metadata, close-during-metadata, and no recipient claim.\n\n## Staging read-only verification\n`media_post_metadata` for a fresh View Once post returned one item, matching its actual database UUID, with no private path. No production or staging DB mutations, media deletions, gateway deployment or merges.\n\nStacked on green PR #28. Run GitHub CI, then retest new creator View Once and second-account replay behavior on localhost. Non-View Once posts and seasonal UI remain unchanged.",
+    "comments": [],
+    "headRefName": "fix/view-once-owner-metadata-20261125",
+    "headRefOid": "de44d236032f53c83f86a02d9389701500b17fdd",
+    "isDraft": true,
+    "mergeStateStatus": "CLEAN",
+    "number": 29,
+    "reviews": [],
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-26T01:24:55Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/45735522254/job/139627696006",
+        "name": "Synthetic PostgreSQL RLS regression",
+        "startedAt": "2026-11-26T01:24:16Z",
+        "status": "COMPLETED",
+        "workflowName": "Staging privacy SQL policies"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-26T01:25:34Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/45735522362/job/139627696759",
+        "name": "Install, lint, test, build",
+        "startedAt": "2026-11-26T01:24:16Z",
+        "status": "COMPLETED",
+        "workflowName": "flicd verification"
+      }
+    ],
+    "title": "Fix creator View Once after refresh: recover source IDs through private media gateway",
+    "url": "https://github.com/Cbaca4/flicd-social/pull/29"
+  },
+  "30": {
+    "baseRefName": "fix/view-once-owner-metadata-20261125",
+    "baseRefOid": "de44d236032f53c83f86a02d9389701500b17fdd",
+    "body": "## Context\nThe creator reports View Once still failing after PR #29. Do **not** mark this fixed. The latest staging REST logs show successful `dumps` reads and creations but no corresponding `media_post_metadata` or `media_owner_frame` RPC in the inspected window. This suggests the request may fail before reaching Supabase, but we cannot infer the exact reason without the localhost gateway outcome and the on-screen error.\n\n## Narrow diagnostics, no permission changes\n- The staging-only localhost gateway now prints **`[staging media] post HTTP <status>`** for `/media/post` in addition to existing owner/frame status; 503 catch logs status only. No credentials, UUIDs, object paths, request bodies, or SQL errors.\n- Distinguish missing/invalid local Dump ID from an **invalid gateway metadata response**, so the creator can report a useful error instead of misleading 'original photo identifiers missing'. Existing 401/403/415/503/network mappings stay intact.\n- Update/add regression coverage for malformed metadata, safe UI diagnostics and missing IDs.\n\n## Next release gate\nCI + one exact browser repro on this commit, with Git SHA, on-screen message and *status-only* `post HTTP` / `owner/frame HTTP` lines, plus the Network request status if neither logs. Do not change staging or production RLS, expose the service role key, or deploy the gateway. Do not merge until the real failure is reproduced and fixed.",
+    "comments": [
+      {
+        "id": "IC_kwDOUbHx7c8AAAABq_bNHg",
+        "author": {
+          "login": "Cbaca4"
+        },
+        "authorAssociation": "OWNER",
+        "body": "### Live staging QA \u2014 creator View Once: PASS (user-reported, November 25, 2026)\n\nThe tester discovered that their earlier failures came from running an outdated local diagnostic checkout. After switching to the correct build, **the creator can open their newly published View Once original successfully and reopen it multiple times as the author**. This resolves the exact creator-repeat-access symptom previously reported. The tester also previously confirmed that normal 24-hour media loads and that View Once posts appear in Home/Explore.\n\n**Scope of this green light:** author-side image delivery and repeat opening, live in browser. This is user-reported successful manual QA, not confirmation of PR merge or production deployment. Recipient one-view replay denial, account switching, expiry/archive at 24 hours, and device QA should remain explicit independent release gates (earlier second-account privacy QA was reported passed, but should be retested as part of a consolidated release candidate).\n\nNext action: preserve these findings in acceptance checklist, run a targeted second-account one-view/replay and expired-post test on the final integration SHA, then proceed with seasonal companion/nav polish. No reason to alter RLS or owner media code in response to the obsolete build error.",
+        "createdAt": "2026-11-26T01:42:34Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Cbaca4/flicd-social/pull/30#issuecomment-7180045598",
+        "viewerDidAuthor": true
+      }
+    ],
+    "headRefName": "fix/owner-media-gateway-diagnostics-20261125",
+    "headRefOid": "5a216c13078ab6688f7c97c2cf2aef5176ba3e65",
+    "isDraft": true,
+    "mergeStateStatus": "CLEAN",
+    "number": 30,
+    "reviews": [],
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-26T01:30:47Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/45736151017/job/139629802262",
+        "name": "Synthetic PostgreSQL RLS regression",
+        "startedAt": "2026-11-26T01:29:59Z",
+        "status": "COMPLETED",
+        "workflowName": "Staging privacy SQL policies"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-26T01:31:01Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/45736151083/job/139629804061",
+        "name": "Install, lint, test, build",
+        "startedAt": "2026-11-26T01:29:58Z",
+        "status": "COMPLETED",
+        "workflowName": "flicd verification"
+      }
+    ],
+    "title": "Diagnose creator View Once gateway metadata before another security change",
+    "url": "https://github.com/Cbaca4/flicd-social/pull/30"
+  },
+  "31": {
+    "baseRefName": "main",
+    "baseRefOid": "06dac0f3add2d2019dd8446adb56db8ac5b24756",
+    "body": "## Goal\nConsolidate the reviewed Security/Companion history, Profile 2.0, release remediation and View Once creator fix into **one exact-SHA release candidate**. This is the branch for controlled staging acceptance\u2014not an authorization to deploy or publish.\n\n## Reconciliation already performed\n- Candidate began at PR #30 head `5a216c13078ab6688f7c97c2cf2aef5176ba3e65`, which already descends from PR #12 (security), PR #13 (Companion), and PR #26 \u2192 #30.\n- Integrated the eight divergent historical `main` commits with an explicit two-parent merge commit. GitHub comparison now reports **0 behind main**. No force-push to main, no squash of reviewed ancestry.\n- Ported historical `main`'s substantive comment-owner fix: `appendSavedComment` now preserves server-returned `user_id`; added test coverage for owner ID and missing owner ID.\n- Kept the newer authenticated comment action / pending-GIF composer tests instead of restoring obsolete pre-refactor tests.\n- Added `docs/integration-gate-2026-11-28.md` for precise acceptance criteria and operational exclusions.\n\n## Confirmed pre-candidate evidence (not enough to approve this head)\n- PR #30: green CI verification + staging SQL workflow at `5a216c1`; reported live creator View Once reopening PASS after correcting stale local checkout.\n- Earlier second-account View Once/private-account QA had passed but must be repeated on **this candidate's exact head**.\n- Security and Companion historical independent local review is recorded in PR #12/#13. Re-evaluate integrated changes and the historical main reconciliation independently.\n\n## Blocking gates\n- [ ] GitHub CI at exact candidate SHA: all tests, security selection, lint/build, SQL privacy.\n- [ ] Dedicated synthetic staging accounts A/B: fresh multi-frame View Once author repeat-open, recipient once-only + replay denial, concurrent claims, account switching and stale blob invalidation.\n- [ ] Verify private/follow/block authorization across Home/Explore/deep-link/DM/Boards, 24-hour expiry **at backend** and owner-only Archive.\n- [ ] Independent integration/security reviewer signs off final file changes and test evidence.\n- [ ] For hosted external beta/public use: separately implement and hostile-test the production ingress/egress gateway per `docs/media-gateway-deployment-contract.md`; localhost runner is *not* deployable.\n- [ ] Review migration-history parity, lifecycle/cleanup, authentication redirect settings, moderation/deletion/legal requirements and mobile QA in their own release gates.\n\n## Safety\n**Keep DRAFT. Do not merge until the exact candidate SHA passes the integration and privacy gates.** Do not deploy `scripts/run-local-staging-media-gateway.mjs` to the Internet, port-forward its 8787 port, expose service credentials, alter RLS for convenience, delete existing media, or change production data. No production deployment or schema migration was performed by creating this PR.\n\nSee [integration gate](https://github.com/Cbaca4/flicd-social/blob/release/integration-candidate-20261128/docs/integration-gate-2026-11-28.md).\n",
+    "comments": [
+      {
+        "id": "IC_kwDOUbHx7c8AAAABsBklww",
+        "author": {
+          "login": "Cbaca4"
+        },
+        "authorAssociation": "OWNER",
+        "body": "### Exact-SHA integration CI \u2014 PASS; live privacy gate still BLOCKED (2026-11-28)\n\nCandidate head: `04fbe3b8f55a1a4461f7e9eceb9f89e90173e966`\n\n- [flicd verification \u2014 SUCCESS](https://github.com/Cbaca4/flicd-social/actions/runs/46215427606): lint, **210/210** account/security tests (22 files), **676/676** full tests (99 files), production build.\n- [Synthetic staging SQL/privacy policy suite \u2014 SUCCESS](https://github.com/Cbaca4/flicd-social/actions/runs/46215427608): RLS, accounts, claims/races, keeps, blocking, archive/expiry, HTTP and profile media checks.\n- GitHub reports the release candidate **0 commits behind main** after the reviewed eight-commit divergence reconciliation. The candidate carries the reviewed security and Companion ancestry.\n\n**No merge approval yet.** CI does not prove live provider behavior or exact staging SQL/function parity. Complete the two-account real-browser View Once/replay/account-switch/expiry/archive test on this SHA and independent backend authorization/security review before changing `main`. Treat server-side 24-hour eligibility and private follower-list access as explicit privacy review gates. Do not post auth tokens, private paths or other sensitive findings into this public PR; use the operator's private review channel.\n\nHosted external-media activation remains a *separate* production gate: [P0 gateway issue #32](https://github.com/Cbaca4/flicd-social/issues/32). Loopback-only gateway remains prohibited from public exposure. No staging/prod migration, hosted deployment or media cleanup performed.\n",
+        "createdAt": "2026-11-29T02:24:11Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Cbaca4/flicd-social/pull/31#issuecomment-7249405379",
+        "viewerDidAuthor": true
+      }
+    ],
+    "headRefName": "release/integration-candidate-20261128",
+    "headRefOid": "04fbe3b8f55a1a4461f7e9eceb9f89e90173e966",
+    "isDraft": true,
+    "mergeStateStatus": "CLEAN",
+    "number": 31,
+    "reviews": [],
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-29T02:22:27Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/46215427608/job/141198322383",
+        "name": "Synthetic PostgreSQL RLS regression",
+        "startedAt": "2026-11-29T02:21:44Z",
+        "status": "COMPLETED",
+        "workflowName": "Staging privacy SQL policies"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-29T02:22:48Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/Cbaca4/flicd-social/actions/runs/46215427606/job/141198322483",
+        "name": "Install, lint, test, build",
+        "startedAt": "2026-11-29T02:21:44Z",
+        "status": "COMPLETED",
+        "workflowName": "flicd verification"
+      }
+    ],
+    "title": "Release candidate: consolidate security, Companion, Profile 2.0 and View Once",
+    "url": "https://github.com/Cbaca4/flicd-social/pull/31"
+  }
+}

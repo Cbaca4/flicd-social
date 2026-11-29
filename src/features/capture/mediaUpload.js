@@ -1,7 +1,9 @@
-import { supabase } from "../../lib/supabase";
+import { supabase, createAccountClient } from "../../lib/supabase";
+import { captureAuthScope } from "../../app/authScope.js";
 
-export const MEDIA_BUCKET = "flicd-media";
-export const MAX_MEDIA_SIZE = 10 * 1024 * 1024;
+export const MEDIA_BUCKET = "flicd-media"; // Legacy public media; retained for existing profiles and archives.
+export const PRIVATE_DUMP_MEDIA_BUCKET = "flicd-dump-private";
+export const MAX_MEDIA_SIZE = 20 * 1024 * 1024;
 export const MAX_MEDIA_COUNT = 20;
 export const ALLOWED_MEDIA_TYPES = ["image/jpeg", "image/png", "image/webp"];
 
@@ -26,7 +28,7 @@ export function validateMediaFile(file) {
     throw new Error("Only JPEG, PNG, and WebP images are supported.");
   }
   if (file.size > MAX_MEDIA_SIZE) {
-    throw new Error("Each image must be 10 MB or smaller.");
+    throw new Error("Each image must be 20 MB or smaller.");
   }
   return file;
 }
@@ -48,35 +50,43 @@ async function getCurrentUserId() {
   return user.id;
 }
 
-export async function uploadDumpImages(files) {
+export async function uploadDumpImages(files, authScope) {
+  const scope = captureAuthScope(authScope), client = createAccountClient(scope);
+  const { assertCurrent, isCurrent } = scope;
   const selected = validateMediaFiles(files);
   const userId = await getCurrentUserId();
+  scope.assertUser(userId);
   const uploadedPaths = [];
 
   try {
     for (const file of selected) {
+      assertCurrent();
       const extension = extensionForType(file.type);
       const path = `${userId}/${createMediaId()}.${extension}`;
-      const { data, error } = await supabase.storage
-        .from(MEDIA_BUCKET)
+      const { data, error } = await client.storage
+        .from(PRIVATE_DUMP_MEDIA_BUCKET)
         .upload(path, file, {
-          cacheControl: "31536000",
+          cacheControl: "60",
           contentType: file.type,
           upsert: false,
         });
       if (error) throw error;
       uploadedPaths.push(data.path);
+      assertCurrent();
     }
     return uploadedPaths;
   } catch (error) {
-    if (uploadedPaths.length) await removeDumpImages(uploadedPaths);
+    // Never issue cleanup using a different account's current SDK credentials.
+    if (isCurrent() && uploadedPaths.length) await removeDumpImages(uploadedPaths, PRIVATE_DUMP_MEDIA_BUCKET, scope);
     throw error;
   }
 }
 
-export async function removeDumpImages(paths) {
+export async function removeDumpImages(paths, bucket = PRIVATE_DUMP_MEDIA_BUCKET, authScope) {
+  const scope = captureAuthScope(authScope), client = createAccountClient(scope);
   const cleanPaths = Array.from(new Set((paths || []).filter(Boolean)));
   if (!cleanPaths.length) return;
-  const { error } = await supabase.storage.from(MEDIA_BUCKET).remove(cleanPaths);
+  if (cleanPaths.some(path => !String(path).startsWith(scope.user + "/"))) throw new Error("Media owner changed.");
+  const { error } = await client.storage.from(bucket).remove(cleanPaths);
   if (error) console.error("Failed to clean up uploaded media:", error);
 }

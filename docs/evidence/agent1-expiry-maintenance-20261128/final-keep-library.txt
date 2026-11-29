@@ -1,0 +1,6 @@
+PASS: canonical list returns original position and stable source/creator, no Storage capability
+PASS: legacy source identities derive from UUID/position, self-owned expired photos import idempotently; other unverified/orphan/once records remain preserved without media
+PASS: deleting a custom Board removes memberships only; canonical photos and unresolved legacy records survive independently
+PASS: explicitly reviewed stable-source entitlement imports without requiring current opt-in/expiry or trusting username snapshots
+PASS: removing a migrated Keep cannot resurrect it from retained legacy records
+PASS: original-photo deletion revokes imported legacy Keep and memberships transactionally

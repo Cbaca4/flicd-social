@@ -1,0 +1,142 @@
+{
+  "base_candidate_sha": "04fbe3b8f55a1a4461f7e9eceb9f89e90173e966",
+  "validated_source_sha": "27c79e9d48ec80388406f5cbfe369f9e55d56875",
+  "branch": "agent1/integration-security-20261128",
+  "checks": {
+    "lint": {
+      "command": "npm run lint",
+      "exit_code": 0
+    },
+    "full-tests": {
+      "command": "npm test",
+      "exit_code": 1
+    },
+    "build": {
+      "command": "npm run build",
+      "exit_code": 0
+    },
+    "migration-artifacts": {
+      "command": "node scripts/verify-media-migration-artifacts.mjs",
+      "exit_code": 0
+    },
+    "dependency-audit": {
+      "command": "npm audit --json",
+      "exit_code": 1
+    },
+    "git rev-list --left-right --count origin/main...HEAD": {
+      "exit_code": 0
+    },
+    "git diff e2129c6 HEAD -- src/features/profile/Boards.jsx src/features/profile/boardApi.js src/features/profile/Boards.creationCancellation.test.jsx": {
+      "exit_code": 0
+    },
+    "git diff b1d0350 HEAD -- src/features/companion public/companion src/app/AppShell.jsx": {
+      "exit_code": 0
+    },
+    "git diff --numstat && git status --short": {
+      "exit_code": 0
+    },
+    "full-tests-green": {
+      "exit_code": 0,
+      "command": "npm test"
+    },
+    "focused-security": {
+      "exit_code": 0,
+      "command": "npm test -- src/app/FlicdApp.accountIsolation.test.jsx src/app/AuthScopeContext.test.jsx src/lib/supabase.accountScope.test.js src/features/home/mediaSessionApi.dispatch.test.js src/features/profile/BoardStudio.lifecycle.test.jsx src/features/profile/EditProfile.accountIsolation.test.jsx src/features/social"
+    },
+    "companion-regressions": {
+      "exit_code": 0,
+      "command": "npm test -- src/features/companion src/app/AppShell.dock.test.jsx src/features/theme/AppShellTheme.test.jsx"
+    },
+    "media-browser": {
+      "exit_code": 0,
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; export FLICD_BROWSER_EVIDENCE_DIR='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/media-browser'; node scripts/verify-local-media-browser.mjs"
+    },
+    "media-security": {
+      "exit_code": 0,
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node scripts/verify-local-media-security.mjs"
+    },
+    "keeps": {
+      "exit_code": 0,
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node scripts/verify-local-keeps.mjs"
+    },
+    "keep-library": {
+      "exit_code": 0,
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node scripts/verify-local-keep-library.mjs"
+    },
+    "media-edge-cases": {
+      "exit_code": 0,
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node scripts/verify-local-media-edge-cases.mjs"
+    },
+    "media-blocking": {
+      "exit_code": 0,
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node scripts/verify-local-media-blocking.mjs"
+    },
+    "media-boundaries": {
+      "exit_code": 0,
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node scripts/verify-local-media-boundaries.mjs"
+    },
+    "media-upgrade": {
+      "exit_code": 0,
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node scripts/verify-local-media-upgrade.mjs"
+    },
+    "media-http": {
+      "exit_code": 0,
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node scripts/verify-local-media-http.mjs"
+    },
+    "workflow-sql": {
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/verify-workflow-sql.mjs",
+      "exit_code": 0
+    },
+    "companion-calendar": {
+      "command": "node src/features/companion/visual-tests/verifyShellCalendar.mjs",
+      "exit_code": 0
+    },
+    "companion-focus": {
+      "command": "node src/features/companion/visual-tests/verifyFocus.mjs",
+      "exit_code": 0
+    },
+    "companion-keyboard": {
+      "command": "node src/features/companion/visual-tests/verifyKeyboardSettings.mjs",
+      "exit_code": 0
+    },
+    "view-once-acceptance": {
+      "command": "export FLICD_LOCAL_PSQL='C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/postgres/pgsql/bin/psql.exe' FLICD_LOCAL_PG_PORT=55439; node C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/verify-view-once-acceptance.mjs",
+      "exit_code": 1
+    },
+    "integrity": {
+      "exit_code": 0,
+      "command": "python -B C:/Users/Baco/AppData/Local/hermes/cache/scratch/agent1-integration-20261128/verify-integrity.py"
+    },
+    "final-lint": {
+      "exit_code": 0,
+      "command": "npm run lint"
+    },
+    "final-tests": {
+      "exit_code": 0,
+      "command": "npm test"
+    },
+    "final-build": {
+      "exit_code": 0,
+      "command": "npm run build"
+    }
+  },
+  "initial_full_suite": {
+    "failed": 2,
+    "passed": 674,
+    "cause": "Windows CRLF checkout; immutable Git blob hashes match approved manifest"
+  },
+  "final_full_suite": {
+    "passed": 676,
+    "files": 99
+  },
+  "acceptance_verdict": "BLOCKED: fresh recipient claim remains possible after 25-hour View Once expiry",
+  "provider_browser_qa": "NOT RUN: no dedicated staging access/session supplied; credentials not inspected",
+  "protected_worktree_status_index_head_unchanged": [
+    "C:/Users/Baco/Downloads/flicd/flicd-app-work",
+    "C:/Users/Baco/Downloads/flicd/flicd-privacy-staging",
+    "C:/Users/Baco/Downloads/flicd/flicd-privacy-staging/.worktrees/hermes-2437b13c",
+    "C:/Users/Baco/Downloads/flicd/flicd-privacy-staging/.worktrees/hermes-6b641f49"
+  ],
+  "postgres_fixture_database_count_after_tests": 0,
+  "owned_database_stopped": true
+}

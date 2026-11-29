@@ -1,0 +1,7 @@
+PASS: tests/security/bootstrap.sql
+PASS: supabase/migrations/20261018050000_stage_private_dump_media_and_membership.sql
+PASS: supabase/migrations/20261018163000_restrict_message_request_updates.sql
+PASS: supabase/migrations/20261018170000_move_member_rls_helper_private.sql
+PASS: tests/security/assertions.sql
+PASS: supabase/migrations/20261113211500_authorize_public_profile_media.sql
+PASS: tests/security/profile-media.assertions.sql

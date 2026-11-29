@@ -7,7 +7,7 @@ export function appendSavedComment(post, savedComment, fallbackHandle = "you") {
       ...(post.comments || []),
       {
         id: savedComment.id,
-        user_id: savedComment.user_id || null,
+        user_id: savedComment.user_id ?? null,
         from: savedComment.username || savedComment.from || fallbackHandle,
         text: savedComment.text ?? null,
         media_type: savedComment.media_type ?? "text",

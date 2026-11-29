@@ -1,0 +1,13 @@
+npm notice run flicd@0.1.0 test
+npm notice run vitest run
+
+ RUN  v5.0.0 C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128
+
+
+ Test Files  99 passed (99)
+      Tests  676 passed (676)
+   Start at  20:54:27
+   Duration  24.69s (environment 76%, import 15%, tests 7%, transform 2%)
+
+    Isolate  99 workers spawned · ~4.16s startup each (spawn + environment, per file)
+             at least ~13.73s faster with isolate: false — reuses workers across files instead of one per file

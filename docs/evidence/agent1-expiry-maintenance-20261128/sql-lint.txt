@@ -1,0 +1,2 @@
+npm notice run flicd@0.1.0 lint
+npm notice run eslint . --ext js,jsx --max-warnings=0

@@ -8,24 +8,26 @@
     "build": "vite build",
     "test": "vitest run",
     "test:watch": "vitest",
-    "lint": "eslint . --ext js,jsx --max-warnings=0"
+    "test:security:expiry": "node scripts/verify-local-media-expiry.mjs",
+    "lint": "eslint . --ext js,jsx --max-warnings=0",
+    "music:upload": "node scripts/upload-beta-music.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.116.0",
-    "@vitejs/plugin-react": "latest",
     "lucide-react": "latest",
     "react": "latest",
     "react-dom": "latest"
   },
   "devDependencies": {
+    "@vitejs/plugin-react": "6.1.1",
     "@testing-library/jest-dom": "latest",
     "@testing-library/react": "latest",
     "@testing-library/user-event": "latest",
-    "eslint": "latest",
+    "eslint": "10.16.0",
     "eslint-plugin-react-hooks": "latest",
     "eslint-plugin-react-refresh": "latest",
     "jsdom": "latest",
-    "vite": "latest",
-    "vitest": "latest"
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
   }
 }

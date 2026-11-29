@@ -1,21 +1,20 @@
 import React from "react";
 import { Check, Heart, Smile, Sparkles } from "lucide-react";
+import { useCompanionSeason } from "./useCompanionSeason.js";
 import {
-  COMPANION_COSTUMES,
   COMPANION_ANIMATIONS,
   normalizeCompanionSettings,
 } from "./companionSettingsConfig.js";
-
-const SPRITE_ROWS = {
-  none: 0,
-  santa: 1,
-  ghost: 2,
-  witch: 3,
-  valentine: 4,
-};
+import {
+  COMPANION_PRESET_COSTUMES,
+  getSeasonalCompanionCostumes,
+} from "./companionCostumes.js";
+import CompanionSprite from "./CompanionSprite.jsx";
 
 export default function CompanionSettings({ value, onChange }) {
   const settings = normalizeCompanionSettings(value);
+  const activeSeason = useCompanionSeason();
+  const seasonalCostumes = getSeasonalCompanionCostumes(activeSeason?.id);
 
   const update = (patch) => {
     const next = normalizeCompanionSettings({
@@ -45,13 +44,13 @@ export default function CompanionSettings({ value, onChange }) {
         </div>
 
         <div style={{ flex: 1, minWidth: 0 }}>
-          <div className="eyebrow">Coming Soon · Companion</div>
+          <div className="eyebrow">Companion</div>
           <h2 id="companion-settings-title" style={{ marginTop: 5 }}>
             Your little capybara
           </h2>
           <p className="subtitle" style={{ marginTop: 5 }}>
-            Keep him in his own little spot above the dock. Turn him off
-            anytime or customize his look and behavior here.
+            Keep him in his own little spot above the dock. Name him, dress
+            him up, or turn him off anytime.
           </p>
         </div>
       </div>
@@ -59,10 +58,7 @@ export default function CompanionSettings({ value, onChange }) {
       <label className="setting-toggle-row">
         <span>
           <strong>Show Companion</strong>
-          <span
-            className="subtitle"
-            style={{ display: "block", marginTop: 3 }}
-          >
+          <span className="subtitle" style={{ display: "block", marginTop: 3 }}>
             Show the capybara on your Flic'd screens.
           </span>
         </span>
@@ -72,9 +68,7 @@ export default function CompanionSettings({ value, onChange }) {
           role="switch"
           aria-label="Show Companion"
           checked={settings.enabled}
-          onChange={(event) =>
-            update({ enabled: event.target.checked })
-          }
+          onChange={(event) => update({ enabled: event.target.checked })}
         />
       </label>
 
@@ -84,12 +78,7 @@ export default function CompanionSettings({ value, onChange }) {
             <div className="eyebrow">Customize Him</div>
             <strong>Make him yours</strong>
           </div>
-
-          <Sparkles
-            size={18}
-            className="muted"
-            aria-hidden="true"
-          />
+          <Sparkles size={18} className="muted" aria-hidden="true" />
         </div>
 
         <label className="setting-field">
@@ -97,9 +86,7 @@ export default function CompanionSettings({ value, onChange }) {
           <input
             className="input"
             value={settings.name}
-            onChange={(event) =>
-              update({ name: event.target.value })
-            }
+            onChange={(event) => update({ name: event.target.value })}
             maxLength={24}
             aria-label="Companion name"
           />
@@ -110,27 +97,47 @@ export default function CompanionSettings({ value, onChange }) {
           <select
             className="input"
             value={settings.costume}
-            onChange={(event) =>
-              update({ costume: event.target.value })
-            }
+            onChange={(event) => update({ costume: event.target.value })}
             aria-label="Costume"
           >
-            {COMPANION_COSTUMES.map((costume) => (
-              <option key={costume.value} value={costume.value}>
-                {costume.label}
-              </option>
-            ))}
+            <optgroup label="Presets">
+              {COMPANION_PRESET_COSTUMES.map((costume) => (
+                <option key={costume.value} value={costume.value}>
+                  {costume.label}
+                </option>
+              ))}
+            </optgroup>
+            {seasonalCostumes.length > 0 && (
+              <optgroup label={`${activeSeason.label} Exclusives`}>
+                {seasonalCostumes.map((costume) => (
+                  <option key={costume.value} value={costume.value}>
+                    {costume.label} ✦
+                  </option>
+                ))}
+              </optgroup>
+            )}
           </select>
         </label>
 
+        {seasonalCostumes.length > 0 && (
+          <div className="companion-exclusive-note" aria-live="polite">
+            <Sparkles size={15} aria-hidden="true" />
+            <span>
+              <strong>{activeSeason.label} exclusives are here.</strong>
+              <span className="subtitle">
+                These limited costumes disappear from the picker when the
+                season ends.
+              </span>
+            </span>
+          </div>
+        )}
+
         <label className="setting-field">
-          <span className="eyebrow">Default animation</span>
+          <span className="eyebrow">Default behavior</span>
           <select
             className="input"
             value={settings.animation}
-            onChange={(event) =>
-              update({ animation: event.target.value })
-            }
+            onChange={(event) => update({ animation: event.target.value })}
             aria-label="Default animation"
           >
             {COMPANION_ANIMATIONS.map((animation) => (
@@ -141,65 +148,35 @@ export default function CompanionSettings({ value, onChange }) {
           </select>
         </label>
 
-        <div className="stack" style={{ gap: 8 }}>
-          <label className="check-row">
-            <input
-              type="checkbox"
-              checked={settings.bubbles}
-              onChange={(event) =>
-                update({ bubbles: event.target.checked })
-              }
-            />
-
-            <span>
-              <strong>Talk bubbles</strong>
-              <span className="subtitle">
-                Let him use the little speech bubbles we've built.
-              </span>
+        <div className="check-row">
+          <input
+            type="checkbox"
+            checked={settings.reactions}
+            onChange={(event) => update({ reactions: event.target.checked })}
+            aria-label="Reactions"
+          />
+          <span>
+            <strong>Tap reactions</strong>
+            <span className="subtitle">
+              Let him answer with floating reactions and tiny phrases.
             </span>
-          </label>
-
-          <label className="check-row">
-            <input
-              type="checkbox"
-              checked={settings.reactions}
-              onChange={(event) =>
-                update({ reactions: event.target.checked })
-              }
-            />
-
-            <span>
-              <strong>Reactions</strong>
-              <span className="subtitle">
-                Allow small approved reactions and seasonal animations.
-              </span>
-            </span>
-          </label>
+          </span>
         </div>
 
         <div className="companion-preview" aria-label="Companion preview">
-          <span
-            className="companion-preview-sprite"
-            data-testid="companion-preview-sprite"
-            style={{
-              "--sprite-row": SPRITE_ROWS[settings.costume] ?? 0,
-            }}
-            aria-hidden="true"
+          <CompanionSprite
+            costume={settings.costume}
+            seasonalEventId={activeSeason?.id}
+            pose={settings.animation === "sit" ? "sit" : "walk"}
+            preview
           />
-
           <div>
-            <strong>{settings.name}</strong>
+            <strong>{settings.name || "Unnamed"}</strong>
             <p className="subtitle" style={{ marginTop: 2 }}>
-              {settings.animation} mode ·{" "}
-              {settings.bubbles ? "bubbles on" : "bubbles off"}
+              {settings.animation} mode
             </p>
           </div>
-
-          <Heart
-            size={15}
-            className="muted"
-            aria-hidden="true"
-          />
+          <Heart size={15} className="muted" aria-hidden="true" />
         </div>
       </div>
 

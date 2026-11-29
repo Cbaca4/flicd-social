@@ -1,0 +1,16 @@
+PASS: server authorizes one specific 24-hour photo Keep and derives creator identity
+PASS: canonical Keep links to two Boards without extra media objects or forged creator IDs
+PASS: expiry, disabled Keep and unfollow preserve grants; creator grouping uses UUID/current username
+PASS: expired new saves denied; blocking suspends existing access and unblock restores only the existing grant
+PASS: per-photo Board removal preserves Board, other membership and canonical grant
+PASS: own 24-hour photos bypass only Keep toggle; View Once remains non-Keepable including owner shortcut
+PASS: legitimate owner management is separate from a non-owner viewer entitlement
+PASS: owner management listing exposes no foreign assets or raw Storage paths
+PASS: owner can organize an archived own 24-hour photo; this does not grant another user a new expired Keep
+PASS: photo deletion atomically cascades all grants/memberships and prevents direct Storage reads before cleanup
+PASS: cleanup retries safely, rejects stale worker completion, and reconciles late uploads after apparent success
+PASS: legacy direct Board writes cannot bypass canonical Keep authorization
+PASS: switching a public creator private stops new grants but preserves previously authorized Keeps
+PASS: removing one saver grant cannot delete another saver grant or the shared source
+PASS: source identity and post media mode cannot be retargeted behind existing grants
+PASS: deletion rollback preserves grants and leaves no jobs; committed whole-post deletion revokes every photo and queues both originals

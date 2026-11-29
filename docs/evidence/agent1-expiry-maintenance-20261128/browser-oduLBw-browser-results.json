@@ -1,0 +1,2670 @@
+{
+  "rasterCases": [
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "vampire",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reaper",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "elf",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "gingerbread",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "reindeer",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cupid",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "love-letter",
+      "season": "none",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 0,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 3,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 5,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 8,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 9,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 10,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "frame": 11,
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "checks": [
+    "Approved prototype evidence and original body sheet hashes unchanged",
+    "264/264 unique costume/season/frame rasters: generated sheet equality, torso containment, protected ear/eye/muzzle/feet, sharp clothing edges",
+    "36/36 approved Superhero/Santa/Witch reference frames match pixel-for-pixel; Everyday neutral art is unchanged",
+    "Both directions and mobile gallery/actual Settings captured without horizontal document overflow"
+  ],
+  "screenshots": [
+    "legacy-vs-integrated-right.png",
+    "legacy-vs-integrated-left.png",
+    "all-costumes-right.png",
+    "all-costumes-left.png",
+    "settings-mobile.png",
+    "settings-320px.png",
+    "settings-mobile-reduced-motion.png"
+  ],
+  "stylesheetMode": "actual production-build CSS (external font import omitted)",
+  "integrationCases": [
+    {
+      "costume": "none",
+      "season": "none",
+      "row": 0,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "none",
+      "season": "none",
+      "row": 0,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "row": 1,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "santa",
+      "season": "none",
+      "row": 1,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "row": 2,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "ghost",
+      "season": "none",
+      "row": 2,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "row": 3,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "witch",
+      "season": "none",
+      "row": 3,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "row": 4,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "valentine",
+      "season": "none",
+      "row": 4,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "row": 5,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "hero",
+      "season": "none",
+      "row": 5,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "row": 6,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "speedster",
+      "season": "none",
+      "row": 6,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "row": 7,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "cosmic",
+      "season": "none",
+      "row": 7,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "halloween",
+      "row": 8,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "pumpkin-king",
+      "season": "halloween",
+      "row": 8,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "vampire",
+      "season": "halloween",
+      "row": 9,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "vampire",
+      "season": "halloween",
+      "row": 9,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "reaper",
+      "season": "halloween",
+      "row": 10,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "reaper",
+      "season": "halloween",
+      "row": 10,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "elf",
+      "season": "christmas",
+      "row": 11,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "elf",
+      "season": "christmas",
+      "row": 11,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "gingerbread",
+      "season": "christmas",
+      "row": 12,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "gingerbread",
+      "season": "christmas",
+      "row": 12,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "reindeer",
+      "season": "christmas",
+      "row": 13,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "reindeer",
+      "season": "christmas",
+      "row": 13,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "cupid",
+      "season": "valentines",
+      "row": 14,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "cupid",
+      "season": "valentines",
+      "row": 14,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "love-letter",
+      "season": "valentines",
+      "row": 15,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "love-letter",
+      "season": "valentines",
+      "row": 15,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "row": 16,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "none",
+      "season": "halloween",
+      "row": 16,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "row": 17,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "hero",
+      "season": "halloween",
+      "row": 17,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "row": 18,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "speedster",
+      "season": "halloween",
+      "row": 18,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "row": 19,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "cosmic",
+      "season": "halloween",
+      "row": 19,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "row": 20,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "none",
+      "season": "christmas",
+      "row": 20,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "row": 21,
+      "direction": 1,
+      "pose": "sit",
+      "passed": true
+    },
+    {
+      "costume": "none",
+      "season": "valentines",
+      "row": 21,
+      "direction": -1,
+      "pose": "sit",
+      "passed": true
+    }
+  ],
+  "interactions": {
+    "walking": [
+      {
+        "costume": "none",
+        "season": "none",
+        "row": 0,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "none",
+        "season": "none",
+        "row": 0,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "santa",
+        "season": "none",
+        "row": 1,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "santa",
+        "season": "none",
+        "row": 1,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "ghost",
+        "season": "none",
+        "row": 2,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "ghost",
+        "season": "none",
+        "row": 2,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "witch",
+        "season": "none",
+        "row": 3,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "witch",
+        "season": "none",
+        "row": 3,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "valentine",
+        "season": "none",
+        "row": 4,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "valentine",
+        "season": "none",
+        "row": 4,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "hero",
+        "season": "none",
+        "row": 5,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "hero",
+        "season": "none",
+        "row": 5,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "speedster",
+        "season": "none",
+        "row": 6,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "speedster",
+        "season": "none",
+        "row": 6,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "cosmic",
+        "season": "none",
+        "row": 7,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "cosmic",
+        "season": "none",
+        "row": 7,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "pumpkin-king",
+        "season": "halloween",
+        "row": 8,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "pumpkin-king",
+        "season": "halloween",
+        "row": 8,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "vampire",
+        "season": "halloween",
+        "row": 9,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "vampire",
+        "season": "halloween",
+        "row": 9,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "reaper",
+        "season": "halloween",
+        "row": 10,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "reaper",
+        "season": "halloween",
+        "row": 10,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "elf",
+        "season": "christmas",
+        "row": 11,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "elf",
+        "season": "christmas",
+        "row": 11,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "gingerbread",
+        "season": "christmas",
+        "row": 12,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "gingerbread",
+        "season": "christmas",
+        "row": 12,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "reindeer",
+        "season": "christmas",
+        "row": 13,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "reindeer",
+        "season": "christmas",
+        "row": 13,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "cupid",
+        "season": "valentines",
+        "row": 14,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "cupid",
+        "season": "valentines",
+        "row": 14,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "love-letter",
+        "season": "valentines",
+        "row": 15,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "love-letter",
+        "season": "valentines",
+        "row": 15,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "none",
+        "season": "halloween",
+        "row": 16,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "none",
+        "season": "halloween",
+        "row": 16,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "hero",
+        "season": "halloween",
+        "row": 17,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "hero",
+        "season": "halloween",
+        "row": 17,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "speedster",
+        "season": "halloween",
+        "row": 18,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "speedster",
+        "season": "halloween",
+        "row": 18,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "cosmic",
+        "season": "halloween",
+        "row": 19,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "cosmic",
+        "season": "halloween",
+        "row": 19,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "none",
+        "season": "christmas",
+        "row": 20,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "none",
+        "season": "christmas",
+        "row": 20,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "none",
+        "season": "valentines",
+        "row": 21,
+        "direction": 1,
+        "frames": 10,
+        "passed": true
+      },
+      {
+        "costume": "none",
+        "season": "valentines",
+        "row": 21,
+        "direction": -1,
+        "frames": 10,
+        "passed": true
+      }
+    ],
+    "responsive": [
+      {
+        "width": 320,
+        "overflow": false,
+        "textFits": true,
+        "liveWidth": 96,
+        "previewWidth": 96,
+        "height": 72,
+        "inZone": true
+      },
+      {
+        "width": 360,
+        "overflow": false,
+        "textFits": true,
+        "liveWidth": 96,
+        "previewWidth": 96,
+        "height": 72,
+        "inZone": true
+      },
+      {
+        "width": 390,
+        "overflow": false,
+        "textFits": true,
+        "liveWidth": 96,
+        "previewWidth": 96,
+        "height": 72,
+        "inZone": true
+      },
+      {
+        "width": 620,
+        "overflow": false,
+        "textFits": true,
+        "liveWidth": 96,
+        "previewWidth": 96,
+        "height": 72,
+        "inZone": true
+      },
+      {
+        "width": 768,
+        "overflow": false,
+        "textFits": true,
+        "liveWidth": 96,
+        "previewWidth": 96,
+        "height": 72,
+        "inZone": true
+      },
+      {
+        "width": 1024,
+        "overflow": false,
+        "textFits": true,
+        "liveWidth": 96,
+        "previewWidth": 96,
+        "height": 72,
+        "inZone": true
+      },
+      {
+        "width": 1440,
+        "overflow": false,
+        "textFits": true,
+        "liveWidth": 96,
+        "previewWidth": 96,
+        "height": 72,
+        "inZone": true
+      }
+    ],
+    "accessibility": [
+      "Native Tab focus, visible unclipped focus outline, Enter reaction and polite status",
+      "Real Chrome accessibility tree contains labeled controls; decorative sprites aria-hidden",
+      "Emulated mobile touch activates the real reaction button; reactions toggle works",
+      "Show Companion switch removes/restores the actual equipped character"
+    ],
+    "motion": [
+      "Live preference freezes measured patrol position without endpoint jump",
+      "Motion resumes only after the normal idle pause"
+    ],
+    "seasons": [
+      {
+        "season": "halloween",
+        "costume": "pumpkin-king",
+        "expiredOnBothSurfaces": true
+      },
+      {
+        "season": "christmas",
+        "costume": "elf",
+        "expiredOnBothSurfaces": true
+      },
+      {
+        "season": "valentines",
+        "costume": "cupid",
+        "expiredOnBothSurfaces": true
+      }
+    ]
+  }
+}

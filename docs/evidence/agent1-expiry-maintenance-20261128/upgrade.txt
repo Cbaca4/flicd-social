@@ -1,0 +1,3 @@
+PASS: forward migration fails transactionally without the synthetic marker, leaving prior schema unchanged
+PASS: forward upgrade preserves existing Keep/source UUIDs and positions, detached legacy evidence and protected preexisting jobs
+PASS: upgraded source deletion revokes existing entitlements without destroying unresolved evidence

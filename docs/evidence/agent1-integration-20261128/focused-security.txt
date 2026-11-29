@@ -1,0 +1,10 @@
+npm notice run flicd@0.1.0 test
+npm notice run vitest run src/app/FlicdApp.accountIsolation.test.jsx src/app/AuthScopeContext.test.jsx src/lib/supabase.accountScope.test.js src/features/home/mediaSessionApi.dispatch.test.js src/features/profile/BoardStudio.lifecycle.test.jsx src/features/profile/EditProfile.accountIsolation.test.jsx src/features/social
+
+ RUN  v5.0.0 C:/Users/Baco/Downloads/flicd/flicd-agent1-integration-20261128
+
+
+ Test Files  22 passed (22)
+      Tests  210 passed (210)
+   Start at  20:48:29
+   Duration  5.43s (environment 65%, import 16%, tests 14%, transform 4%)

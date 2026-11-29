@@ -1,0 +1,32 @@
+PASS: desktop StrictMode My Photos uses private Blob media that actually decodes
+PASS: Kept from Others groups an expired authorized photo by stable creator UUID
+PASS: existing Keep links to two custom Boards with one entitlement and zero new Storage objects
+PASS: custom Board creation, customization and pinning work through owner RLS
+PASS: legacy Saves remain visible as preserved review records without media URLs
+PASS: removing one Board membership retains the same photo in its other Board and creator group
+PASS: block and unblock suspend then restore an existing expired Keep without deleting it
+PASS: lost claim acknowledgement consumes once, but only the SAME live page can recover
+PASS: refresh/new page preserves metadata/interactions but cannot establish another viewing session
+PASS: simultaneous independent same-account browser pages have exactly one winner
+PASS: a different eligible account can view that same post independently on mobile and swipe all frames
+PASS: mobile collection layout stays within viewport and an unorganized Keep can be removed independently
+PASS: own expired Archive saves the selected original position 7 rather than dense index 1
+PASS: owner Archive displays legitimate View Once management without any Keep shortcut
+PASS: A3-R3-001 desktop Cancel blocks delayed identity dispatch and preserves replacement=false
+PASS: A3-R3-001 desktop Cancel blocks delayed identity dispatch and preserves replacement=true
+PASS: A3-R3-001 desktop Cancel blocks delayed session dispatch and preserves replacement=false
+PASS: A3-R3-001 desktop Cancel blocks delayed session dispatch and preserves replacement=true
+PASS: A3-R3-001 mobile Cancel blocks delayed identity dispatch and preserves replacement=false
+PASS: A3-R3-001 mobile Cancel blocks delayed identity dispatch and preserves replacement=true
+PASS: A3-R3-001 mobile Cancel blocks delayed session dispatch and preserves replacement=false
+PASS: A3-R3-001 mobile Cancel blocks delayed session dispatch and preserves replacement=true
+PASS: Round 3 desktop Board draft never reaches PostgreSQL after delayed identity and B
+PASS: Round 3 desktop Board draft never reaches PostgreSQL after delayed identity and ABA
+PASS: Round 3 mobile Board draft never reaches PostgreSQL after delayed identity and B
+PASS: Round 3 mobile Board draft never reaches PostgreSQL after delayed identity and ABA
+PASS: Round 3 obsolete Viewer claim never reaches the HTTP gateway during credential acquisition (close)
+PASS: Round 3 obsolete Viewer claim never reaches the HTTP gateway during credential acquisition (B)
+PASS: Round 3 obsolete Viewer claim never reaches the HTTP gateway during credential acquisition (ABA)
+PASS: Round 3 unconsumed pending-page fixture still permits one valid accepted claim without refund on close
+PASS: original author deletion revokes new delivery before cleanup and refresh releases stale Blob URLs
+PASS: no unexpected JavaScript runtime exceptions in desktop/mobile component flows

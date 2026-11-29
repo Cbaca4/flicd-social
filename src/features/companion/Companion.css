@@ -10,6 +10,10 @@
   padding-bottom: 132px;
 }
 
+.flicd-app .viewer-screen {
+  padding-bottom: 190px;
+}
+
 .flicd-app .bottom-dock {
   position: absolute;
   bottom: max(18px, env(safe-area-inset-bottom));
@@ -17,47 +21,47 @@
 
 .companion-zone {
   position: absolute;
-  left: 18px;
-  right: 18px;
-  bottom: calc(90px + env(safe-area-inset-bottom));
-  height: 78px;
+  left: 14px;
+  right: 14px;
+  bottom: calc(91px + env(safe-area-inset-bottom));
+  height: 88px;
   z-index: 45;
   overflow: hidden;
+  contain: layout paint;
   pointer-events: none;
 }
 
-.companion-path {
-  position: absolute;
-  left: 5%;
-  right: 5%;
-  bottom: 7px;
-  height: 2px;
-  border-radius: 99px;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.1),
-    transparent
-  );
+/* Let the keyboard outline extend beyond the paint-contained patrol area. */
+.companion-zone:focus-within {
+  overflow: visible;
+  contain: layout;
 }
+
 
 .companion-walker {
+  --companion-width: 96px;
   position: absolute;
-  bottom: 3px;
-  left: 0;
-  width: 96px;
-  height: 72px;
+  bottom: 1px;
+  left: clamp(
+    2%,
+    var(--companion-position, 18%),
+    calc(100% - var(--companion-width) - 2%)
+  );
+  width: var(--companion-width);
+  height: 78px;
   display: grid;
   place-items: end center;
-  filter: drop-shadow(0 10px 16px rgba(0, 0, 0, 0.28));
+  filter: drop-shadow(0 8px 13px rgba(0, 0, 0, 0.26));
   pointer-events: none;
-  will-change: transform;
+  transition: left var(--companion-travel-duration, 0ms) linear;
+  will-change: left;
 }
 
 .companion-character {
   position: relative;
-  width: 96px;
-  height: 72px;
+  inset: auto;
+  width: var(--companion-width);
+  height: 78px;
   border: 0;
   padding: 0;
   background: transparent;
@@ -65,6 +69,8 @@
   display: grid;
   place-items: end center;
   cursor: pointer;
+  transform: scaleX(var(--capy-facing, 1));
+  transform-origin: center bottom;
 }
 
 .companion-character:focus-visible {
@@ -74,69 +80,279 @@
 }
 
 .capybara-pixel-sprite {
+  position: relative;
   display: block;
   width: 96px;
   height: 72px;
   image-rendering: pixelated;
-  background-image: url("/companion/companion-sprite.svg");
+  background-image: url("/companion/companion-fitted-sprite.svg");
   background-repeat: no-repeat;
-  background-size: 768px 360px;
+  background-size: 1152px 1584px;
   background-position: 0 calc(var(--sprite-row, 0) * -72px);
+  overflow: hidden;
 }
 
-.companion-walk .capybara-pixel-sprite {
-  animation: capySpriteWalk 0.72s steps(4, end) infinite;
+/* Validated fitted art contains every layer. Disable legacy overlays in either
+   CSS order; the approved comparison retains its own untouched legacy styles. */
+.capybara-pixel-sprite::before,
+.capybara-pixel-sprite::after {
+  content: none;
+  display: none;
 }
 
-.companion-sit .capybara-pixel-sprite {
-  animation: capySpriteSit 1s steps(2, end) infinite;
+.companion-costume-hero::before {
+  left: 12px;
+  top: 30px;
+  width: 20px;
+  height: 28px;
+  background: linear-gradient(90deg, #4f69ff 0 55%, #f5f5ff 55% 75%, #d83a4b 75% 100%);
+  clip-path: polygon(0 0, 100% 12%, 76% 100%, 38% 78%, 0 100%);
 }
 
-.companion-talk .capybara-pixel-sprite {
-  animation: capySpriteTalk 0.6s steps(2, end) infinite;
+.companion-costume-hero::after {
+  left: 53px;
+  top: 23px;
+  width: 16px;
+  height: 5px;
+  background: #f2d85f;
+  box-shadow: 3px 7px 0 #e0bb31;
 }
 
-.companion-nameplate {
+.companion-costume-speedster::before {
+  left: 49px;
+  top: 18px;
+  width: 19px;
+  height: 7px;
+  background: #e85b43;
+  transform: skewX(-20deg);
+  box-shadow: -6px 7px 0 #f4cf4e;
+}
+
+.companion-costume-speedster::after {
+  left: 19px;
+  top: 50px;
+  width: 58px;
+  height: 8px;
+  background: linear-gradient(90deg, transparent, #ed4747 35%, #f5cd4a 65%, transparent);
+  opacity: 0.85;
+}
+
+.companion-costume-cosmic::before {
+  left: 14px;
+  top: 28px;
+  width: 48px;
+  height: 28px;
+  background: linear-gradient(90deg, #5142a8, #2562c7 55%, #19a7d8);
+  clip-path: polygon(0 10%, 22% 0, 100% 8%, 83% 100%, 15% 88%);
+  opacity: 0.9;
+}
+
+.companion-costume-cosmic::after {
+  left: 58px;
+  top: 18px;
+  width: 5px;
+  height: 5px;
+  background: #fff6a6;
+  box-shadow: 9px 8px 0 #ffffff, 1px 16px 0 #ffdc67;
+}
+
+.companion-costume-pumpkin-king::before,
+.companion-costume-vampire::before,
+.companion-costume-reaper::before,
+.companion-costume-elf::before,
+.companion-costume-gingerbread::before,
+.companion-costume-reindeer::before,
+.companion-costume-cupid::before,
+.companion-costume-love-letter::before {
+  top: 17px;
+  left: 50px;
+}
+
+.companion-costume-pumpkin-king::before {
+  width: 22px;
+  height: 8px;
+  background: #ef8f27;
+  box-shadow: 3px -4px 0 #ef8f27, 8px -7px 0 #ef8f27;
+}
+
+.companion-costume-pumpkin-king::after {
+  left: 57px;
+  top: 28px;
+  width: 12px;
+  height: 5px;
+  background: #f4c84f;
+  box-shadow: -5px 8px 0 #8b43a9;
+}
+
+.companion-costume-vampire::before {
+  width: 20px;
+  height: 7px;
+  background: #24202a;
+  box-shadow: 5px 6px 0 #7d314d;
+}
+
+.companion-costume-vampire::after {
+  left: 71px;
+  top: 45px;
+  width: 4px;
+  height: 8px;
+  background: #f1f1f1;
+  box-shadow: 7px 0 0 #f1f1f1;
+}
+
+.companion-costume-reaper::before {
+  width: 23px;
+  height: 8px;
+  background: #2b2631;
+  box-shadow: 4px 6px 0 #6e6175, -4px 12px 0 #2b2631;
+}
+
+.companion-costume-elf::before {
+  width: 21px;
+  height: 10px;
+  background: #49a66a;
+  clip-path: polygon(0 100%, 28% 0, 100% 40%, 58% 100%);
+  box-shadow: 4px 7px 0 #d84c4c;
+}
+
+.companion-costume-gingerbread::before {
+  left: 28px;
+  top: 45px;
+  width: 33px;
+  height: 8px;
+  background: #d39b5f;
+  box-shadow: 6px 5px 0 #fff3d4, 18px 5px 0 #fff3d4;
+}
+
+.companion-costume-reindeer::before {
+  width: 20px;
+  height: 7px;
+  background: #7a4a35;
+  transform: rotate(-12deg);
+  box-shadow: -6px 4px 0 #7a4a35, 11px 4px 0 #7a4a35;
+}
+
+.companion-costume-reindeer::after {
+  left: 75px;
+  top: 39px;
+  width: 6px;
+  height: 6px;
+  background: #d84747;
+}
+
+.companion-costume-cupid::before {
+  left: 26px;
+  top: 35px;
+  width: 34px;
+  height: 7px;
+  border: 3px solid #f08aae;
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0;
+}
+
+.companion-costume-cupid::after {
+  left: 60px;
+  top: 18px;
+  width: 12px;
+  height: 7px;
+  background: #f08aae;
+  clip-path: polygon(0 50%, 100% 0, 80% 100%);
+}
+
+.companion-costume-love-letter::before {
+  left: 25px;
+  top: 43px;
+  width: 32px;
+  height: 20px;
+  background: #fff6f6;
+  border: 3px solid #e26483;
+}
+
+.companion-costume-love-letter::after {
+  left: 48px;
+  top: 51px;
+  width: 9px;
+  height: 9px;
+  background: #e26483;
+  transform: rotate(45deg);
+}
+
+.capybara-pixel-sprite[data-pose="walk"] {
+  animation: capySpriteWalk var(--companion-walk-cycle, 1400ms) steps(1, end) infinite;
+}
+
+.capybara-pixel-sprite[data-pose="idle"] {
+  animation: capyIdle 2.2s steps(1, end) infinite;
+}
+
+.capybara-pixel-sprite[data-pose="sit"] {
+  /* Keep a seated frame even when reduced motion disables the animation. */
+  background-position-x: -960px;
+  animation: capySpriteSit 850ms step-end infinite;
+}
+
+.companion-season-halloween .companion-costume-none::after,
+.companion-season-halloween .companion-costume-hero::after,
+.companion-season-halloween .companion-costume-speedster::after,
+.companion-season-halloween .companion-costume-cosmic::after {
+  box-shadow: 9px 8px 0 #f28c28, 19px 1px 0 #8d4aa8;
+}
+
+.companion-season-christmas .companion-costume-none::before {
+  left: 48px;
+  top: 18px;
+  width: 22px;
+  height: 7px;
+  background: #f1f1f1;
+  box-shadow: 5px -5px 0 #cc414e, 10px -9px 0 #cc414e;
+}
+
+.companion-season-valentines .companion-costume-none::after {
+  left: 58px;
+  top: 21px;
+  width: 7px;
+  height: 7px;
+  background: #ee6d99;
+  transform: rotate(45deg);
+  box-shadow: 8px 3px 0 #f4a0bc;
+}
+
+.companion-rest-marker {
   position: absolute;
   left: 50%;
-  bottom: -1px;
+  bottom: 2px;
+  width: 54px;
+  height: 3px;
   transform: translateX(-50%);
-  padding: 3px 7px;
-  border-radius: 99px;
-  background: rgba(14, 15, 18, 0.86);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  color: var(--muted);
-  font-size: 8px;
-  white-space: nowrap;
-  pointer-events: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
 }
 
-.companion-talk,
+/* Reactions intentionally have no visual container: only the emoji/phrase floats. */
 .companion-reaction {
+  --reaction-inset: 24px;
   position: absolute;
-  left: 50%;
-  bottom: 56px;
-  transform: translateX(-50%);
-  padding: 6px 9px;
-  border-radius: 13px;
-  background: rgba(14, 15, 18, 0.94);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-  font-size: 9px;
-  color: var(--text);
+  left: clamp(
+    var(--reaction-inset),
+    var(--companion-bubble-position, 50%),
+    calc(100% - var(--reaction-inset))
+  );
+  bottom: 62px;
+  z-index: 4;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
   white-space: nowrap;
   pointer-events: none;
-  animation: companionBubble 3.6s ease both;
+  animation: companionReaction 1.6s ease both;
 }
 
-.companion-reaction {
-  bottom: 58px;
-  font-size: 15px;
-  padding: 4px 6px;
-  animation: companionReaction 1.2s ease both;
-}
-
-/* Settings */
 .companion-settings {
   padding: 18px;
 }
@@ -207,7 +423,7 @@
 
 .companion-preview {
   display: grid;
-  grid-template-columns: 58px minmax(0, 1fr) auto;
+  grid-template-columns: 96px minmax(0, 1fr) auto;
   align-items: center;
   gap: 10px;
   margin-top: 2px;
@@ -218,16 +434,28 @@
 }
 
 .companion-preview-sprite {
-  width: 58px;
-  height: 50px;
-  display: block;
-  image-rendering: pixelated;
-  background-image: url("/companion/companion-sprite.svg");
-  background-repeat: no-repeat;
-  background-size: 533px 250px;
-  background-position: 0 calc(var(--sprite-row, 0) * -50px);
-  transform: scale(0.72);
+  transform: none;
   transform-origin: center;
+}
+
+.companion-preview > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.companion-exclusive-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 11px 12px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.companion-exclusive-note .subtitle {
+  display: block;
+  margin-top: 3px;
 }
 
 .settings-section-label {
@@ -235,81 +463,54 @@
 }
 
 @keyframes capySpriteWalk {
-  from {
-    background-position-x: 0;
-  }
-  to {
-    background-position-x: -384px;
-  }
+  0% { background-position-x: 0; }
+  10% { background-position-x: -96px; }
+  20% { background-position-x: -192px; }
+  30% { background-position-x: -288px; }
+  40% { background-position-x: -384px; }
+  50% { background-position-x: -480px; }
+  60% { background-position-x: -576px; }
+  70% { background-position-x: -672px; }
+  80% { background-position-x: -768px; }
+  90% { background-position-x: -864px; }
+  100% { background-position-x: 0; }
+}
+
+@keyframes capyIdle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(1px); }
 }
 
 @keyframes capySpriteSit {
-  from {
-    background-position-x: -384px;
-  }
-  to {
-    background-position-x: -576px;
-  }
-}
-
-@keyframes capySpriteTalk {
-  from {
-    background-position-x: -576px;
-  }
-  to {
-    background-position-x: -768px;
-  }
-}
-
-@keyframes companionBubble {
-  0%,
-  12% {
-    opacity: 0;
-    transform: translate(-50%, 8px) scale(0.96);
-  }
-
-  20%,
-  82% {
-    opacity: 1;
-    transform: translate(-50%, 0) scale(1);
-  }
-
-  100% {
-    opacity: 0;
-    transform: translate(-50%, -5px) scale(0.98);
-  }
+  0% { background-position-x: -960px; }
+  50% { background-position-x: -1056px; }
+  100% { background-position-x: -960px; }
 }
 
 @keyframes companionReaction {
   0% {
     opacity: 0;
-    transform: translate(-50%, 8px) scale(0.7);
+    transform: translate(-50%, 6px) scale(0.7);
   }
-
-  20% {
+  18% {
     opacity: 1;
     transform: translate(-50%, -1px) scale(1.08);
   }
-
   100% {
     opacity: 0;
-    transform: translate(-50%, -15px) scale(1);
+    transform: translate(-50%, -18px) scale(1);
   }
 }
 
 @media (max-width: 900px) {
-  .flicd-app .app-frame {
-    height: 100dvh;
-  }
-
-  .flicd-app .screen {
-    padding-bottom: 126px;
-  }
-
+  .flicd-app .app-frame { height: 100dvh; }
+  .flicd-app .screen { padding-bottom: 126px; }
+  .flicd-app .viewer-screen { padding-bottom: 190px; }
   .companion-zone {
     left: 12px;
     right: 12px;
     bottom: calc(78px + env(safe-area-inset-bottom));
+    height: 84px;
   }
 }
 
@@ -321,32 +522,44 @@
   }
 
   .companion-zone {
-    height: 70px;
+    height: 78px;
     bottom: calc(72px + env(safe-area-inset-bottom));
   }
 
-  .companion-walker,
-  .companion-character,
-  .capybara-pixel-sprite {
-    width: 86px;
-    height: 64px;
+  .companion-walker {
+    height: 74px;
   }
 
-  .capybara-pixel-sprite {
-    background-size: 683px 320px;
+  .companion-character {
+    height: 74px;
+  }
+
+  .companion-reaction {
+    --reaction-inset: 22px;
+    font-size: 14px;
+  }
+
+  .companion-preview {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
+
+  .companion-preview > svg {
+    display: none;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .companion-walk,
-  .companion-sit,
-  .companion-talk .capybara-pixel-sprite,
-  .companion-talk,
-  .companion-reaction {
-    animation: none;
+  /* The shared stylesheet cancels every transition immediately. Keep this one
+     measurable until the media listener freezes it at its current position;
+     that same update sets its duration to zero and cancels further patrol. */
+  .companion-walker {
+    transition: left var(--companion-travel-duration, 0ms) linear !important;
   }
 
-  .companion-walk {
-    transform: translateX(35%);
+  .companion-character,
+  .capybara-pixel-sprite[data-pose],
+  .companion-reaction {
+    animation: none;
+    transition-duration: 0ms !important;
   }
 }

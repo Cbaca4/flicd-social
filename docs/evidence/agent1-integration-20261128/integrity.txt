@@ -1,0 +1,3 @@
+PASS: 8 approved Companion hashes; fresh Windows checkout preserves all 5 text references and source CSS
+PASS: historical Security and combined Companion publication tree identities
+PASS: owned PostgreSQL and fixed browser/Vite fixture ports are closed
