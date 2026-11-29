@@ -1,0 +1,8 @@
+# Approved Companion reference hashes and fixture CSS require canonical LF bytes.
+# Keep these exact files portable even when core.autocrlf=true on Windows.
+/public/companion/companion-sprite.svg text eol=lf
+/src/features/companion/prototype/costumePrototype.js text eol=lf
+/src/features/companion/prototype/prototypePage.js text eol=lf
+/src/features/companion/prototype/evidence/browser-results.json text eol=lf
+/src/features/companion/prototype/evidence/review.html text eol=lf
+/src/styles.css text eol=lf
