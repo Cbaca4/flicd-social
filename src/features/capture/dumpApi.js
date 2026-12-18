@@ -2,6 +2,7 @@ import { supabase, createAccountClient } from "../../lib/supabase";
 import { captureAuthScope } from "../../app/authScope.js";
 import { getCurrentUserId, getFollowingIds } from "../social/socialApi.js";
 import { hydrateMusicTracks } from "../music/musicApi.js";
+import { normalizeRollStyle, validateRollFrameCount } from "./rollMotion.js";
 
 
 export const MAX_POSTS_PER_24_HOURS = 3;
@@ -32,12 +33,17 @@ export async function createDump({
   expiry,
   context = null,
   frameCount = null,
+  rollStyle = "classic",
   items = [],
   musicTrackId = null,
   location = null,
   taggedUserIds = [],
   allowOthersToKeep = false,
 }, authScope) {
+  if (type === "roll") {
+    validateRollFrameCount(frameCount ?? items.length);
+    if (frameCount !== null && frameCount !== items.length) throw new Error("Roll frame count does not match its photos.");
+  }
   const scope = captureAuthScope(authScope), client = createAccountClient(scope);
   const { assertCurrent } = scope;
   const userId = await getCurrentUserId();
@@ -58,6 +64,7 @@ export async function createDump({
       expiry,
       context,
       frame_count: frameCount,
+      ...(type === "roll" && normalizeRollStyle(rollStyle) !== "classic" ? { roll_style: normalizeRollStyle(rollStyle) } : {}),
       music_track_id: musicTrackId,
       allow_others_to_keep: expiry === "24h" && Boolean(allowOthersToKeep),
       location_name: location?.name || null,

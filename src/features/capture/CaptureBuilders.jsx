@@ -4,6 +4,8 @@ import { ROLL_STAGES, getNextRollStage } from './rollPresentation.js';
 import { MAX_MEDIA_COUNT, validateMediaFile, validateMediaFiles } from './mediaUpload.js';
 import MusicPicker from '../music/MusicPicker.jsx';
 import PostMetadataPicker from './PostMetadataPicker.jsx';
+import { MAX_ROLL_FRAMES, validateRollFrameCount } from './rollMotion.js';
+import { RollDraftPreview, RollStylePicker } from './RollMotion.jsx';
 
 const MEDIA_ACCEPT = 'image/jpeg,image/png,image/webp';
 const DUMP_MOODS = ['golden hour', 'late night', 'chaotic', 'nostalgic', 'summer'];
@@ -110,9 +112,12 @@ function RollDeveloping({ frameCount, onComplete }) {
 }
 
 export function RollBuilder({ activeSpaceId, onCancel, onPost }) {
-  const [frames, setFrames] = React.useState(8);
+  const [frames, setFrames] = React.useState(MAX_ROLL_FRAMES);
+  const [rollStyle, setRollStyle] = React.useState('classic');
+  const submittingRef = React.useRef(false);
   const [shot, setShot] = React.useState(0);
   const [capturedFiles, setCapturedFiles] = React.useState([]);
+  const capturedFilesRef = React.useRef([]);
   const [expiry, setExpiry] = React.useState('once');
   const [developing, setDeveloping] = React.useState(false);
   const [developed, setDeveloped] = React.useState(false);
@@ -125,9 +130,23 @@ export function RollBuilder({ activeSpaceId, onCancel, onPost }) {
   const captureInputRef = React.useRef(null);
 
   const handleCaptureClick = () => { setError(''); captureInputRef.current?.click(); };
-  const handleCapture = (event) => { const file = event.target.files?.[0]; event.target.value = ''; try { validateMediaFile(file); setCapturedFiles(current => [...current, file]); setShot(current => Math.min(frames, current + 1)); setError(''); } catch (captureError) { setError(captureError.message || 'Could not capture that frame.'); } };
+  const handleCapture = (event) => {
+    const incoming = Array.from(event.target.files || []);
+    event.target.value = '';
+    if (!incoming.length) return;
+    try {
+      incoming.forEach(validateMediaFile);
+      const next = [...capturedFilesRef.current, ...incoming];
+      if (next.length > frames) throw new Error(`Choose up to ${frames} frames for this Roll.`);
+      capturedFilesRef.current = next;
+      setCapturedFiles(next);
+      setError('');
+    } catch (captureError) { setError(captureError.message || 'Could not capture that frame.'); }
+  };
   const post = async () => {
-    if (capturedFiles.length !== frames || posting) return;
+    if (capturedFiles.length !== frames || posting || submittingRef.current) return;
+    validateRollFrameCount(frames);
+    submittingRef.current = true;
     try {
       setPosting(true);
       setError('');
@@ -136,6 +155,7 @@ export function RollBuilder({ activeSpaceId, onCancel, onPost }) {
         expiry,
         channel: activeSpaceId,
         frameCount: frames,
+        rollStyle,
         musicTrack,
         location,
         taggedUsers,
@@ -145,10 +165,11 @@ export function RollBuilder({ activeSpaceId, onCancel, onPost }) {
     } catch (postError) {
       setError(postError.message || 'Could not post roll.');
       setPosting(false);
+      submittingRef.current = false;
     }
   };
   if (developing) return <div className="screen"><RollDeveloping frameCount={frames} onComplete={() => setDeveloped(true)} /><div className="row" style={{ justifyContent: 'center', marginTop: 16 }}><button className="btn" onClick={onCancel} disabled={posting}>Cancel</button><button className="btn btn-primary" disabled={!developed || posting} onClick={post}>{posting ? 'Uploading…' : developed ? 'Post roll' : 'Developing…'}</button></div>{error && <p role="alert" className="subtitle" style={{ textAlign: 'center', marginTop: 10 }}>{error}</p>}</div>;
-  return <div className="screen"><div className="topbar"><div><div className="eyebrow">New roll</div><h1 className="title">Disposable camera energy</h1></div><button className="btn" onClick={onCancel}>Cancel</button></div>{shot === 0 ? <div className="stack"><div className="card"><p className="subtitle">Pick how many frames you want. Each frame is captured from an image file and cannot be deleted or reordered once captured.</p><div className="wrap" style={{ marginTop: 14 }}>{[8, 12, 24].map(n => <Pill key={n} active={frames === n} onClick={() => setFrames(n)}>{n} frames</Pill>)}</div></div><button className="btn btn-primary" onClick={() => { setCapturedFiles([]); setShot(1); }}>Start roll</button></div> : <div className="stack"><input ref={captureInputRef} type="file" accept={MEDIA_ACCEPT} capture="environment" onChange={handleCapture} style={{ display: 'none' }} /><div className="row" style={{ justifyContent: 'space-between' }}><span className="eyebrow">Frames</span><span className="flicd-mono">{capturedFiles.length}/{frames}</span></div><div className="grid grid-3">{Array.from({ length: frames }).map((_, i) => <div key={i} className="board-cover" style={{ opacity: i < capturedFiles.length ? .95 : .28 }}><span style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', padding: 8, textAlign: 'center' }}>{i < capturedFiles.length ? capturedFiles[i].name : i + 1}</span></div>)}</div>{capturedFiles.length < frames ? <button className="btn btn-cyan" onClick={handleCaptureClick}>Capture frame {capturedFiles.length + 1}</button> : <button className="btn btn-cyan" onClick={() => setDeveloping(true)}>Develop roll</button>}{error && <p role="alert" className="subtitle">{error}</p>}{capturedFiles.length === frames && <><MusicPicker value={musicTrack} onChange={setMusicTrack} onClear={() => setMusicTrack(null)} disabled={posting} />
+  return <div className="screen"><div className="topbar"><div><div className="eyebrow">New roll</div><h1 className="title">Make a memory move</h1></div><button className="btn" onClick={onCancel}>Cancel</button></div>{shot === 0 ? <div className="stack"><div className="card"><p className="subtitle">Choose 1–8 frames. Capture photos or choose them from your gallery.</p><div className="wrap" style={{ marginTop: 14 }}>{Array.from({ length: MAX_ROLL_FRAMES }, (_, i) => i + 1).map(n => <Pill key={n} active={frames === n} onClick={() => setFrames(n)}>{n} {n === 1 ? 'frame' : 'frames'}</Pill>)}</div></div><button className="btn btn-primary" onClick={() => { capturedFilesRef.current = []; setCapturedFiles([]); setShot(1); }}>Start roll</button></div> : <div className="stack"><input ref={captureInputRef} type="file" accept={MEDIA_ACCEPT} capture="environment" onChange={handleCapture} style={{ display: 'none' }} /><div className="row" style={{ justifyContent: 'space-between' }}><span className="eyebrow">Frames</span><span className="flicd-mono">{capturedFiles.length}/{frames}</span></div><div className="grid grid-3">{Array.from({ length: frames }).map((_, i) => <div key={i} className="board-cover" style={{ opacity: i < capturedFiles.length ? .95 : .28 }}><span style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', padding: 8, textAlign: 'center' }}>{i < capturedFiles.length ? capturedFiles[i].name : i + 1}</span></div>)}</div>{capturedFiles.length < frames ? <div className="wrap"><button className="btn btn-cyan" onClick={handleCaptureClick}>Capture frame {capturedFiles.length + 1}</button><label className="btn">Choose photos<input type="file" accept={MEDIA_ACCEPT} multiple onChange={handleCapture} style={{ display: 'none' }} /></label></div> : <button className="btn btn-cyan" onClick={() => setDeveloping(true)}>Develop roll</button>}{error && <p role="alert" className="subtitle">{error}</p>}{capturedFiles.length === frames && <><RollStylePicker value={rollStyle} onChange={setRollStyle} /><RollDraftPreview files={capturedFiles} style={rollStyle} /><MusicPicker value={musicTrack} onChange={setMusicTrack} onClear={() => setMusicTrack(null)} disabled={posting} />
 <PostMetadataPicker location={location} onLocationChange={setLocation} taggedUsers={taggedUsers} onTaggedUsersChange={setTaggedUsers} disabled={posting} />
 <div className="card">
   <p className="eyebrow">Board keeps</p>

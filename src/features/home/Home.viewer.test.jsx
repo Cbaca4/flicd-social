@@ -3,7 +3,7 @@
 import React from "react";
 import "@testing-library/jest-dom/vitest";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { cleanup, fireEvent, screen, waitFor } from "@testing-library/react";
+import { act, cleanup, fireEvent, screen, waitFor } from "@testing-library/react";
 import { renderAccount } from '../../../tests/security/renderAccount.jsx';
 const render = (ui, options) => renderAccount(ui, 'me', options);
 import { Viewer } from "./Home.jsx";
@@ -233,4 +233,58 @@ expect(image.getAttribute("src")).toBe(
   });
 
 
+});
+
+describe("Roll Motion viewer isolation", () => {
+  afterEach(() => cleanup());
+
+  it("does not offer Motion or expose frames before a successful View Once reveal", async () => {
+    const post = {
+      id: "motion-once", type: "roll", rollStyle: "echo", mode: "once",
+      author: "friend", authorId: "friend", postedMinutesAgo: 1, likes: 0, comments: [],
+      items: [{ id: "p1", note: "private moment", imagePath: "private/p1.png" }],
+    };
+    const onMarkViewed = vi.fn().mockResolvedValue(true);
+    const { container } = render(<Viewer post={post} currentUserId="me" onMarkViewed={onMarkViewed} />);
+    expect(screen.queryByRole("button", { name: "Play motion" })).not.toBeInTheDocument();
+    expect(container.querySelector('img[src="blob:private-frame"]')).toBeNull();
+    expect(container.querySelector(".roll-echo-inset")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Tap to view once" }));
+    await waitFor(() => expect(screen.getByRole("button", { name: "Play motion" })).toBeInTheDocument());
+    expect(onMarkViewed).toHaveBeenCalledTimes(1);
+  });
+
+  it("ignores Motion metadata on Dumps and old Rolls", () => {
+    const base = { id: "legacy", mode: "24h", author: "friend", likes: 0, comments: [], items: [{ note: "frame", imagePath: "one.png" }] };
+    const { rerender } = render(<Viewer post={{ ...base, type: "dump", rollStyle: "echo" }} />);
+    expect(screen.queryByRole("button", { name: "Play motion" })).not.toBeInTheDocument();
+    rerender(<Viewer post={{ ...base, type: "roll", frameCount: 24 }} />);
+    expect(screen.queryByRole("button", { name: "Play motion" })).not.toBeInTheDocument();
+  });
+});
+
+describe("Roll Motion playback", () => {
+  afterEach(() => { cleanup(); vi.useRealTimers(); });
+
+  it("advances loaded photos, reuses prior media for Echo, and stops when comments open", () => {
+    vi.useFakeTimers();
+    const post = {
+      id: "echo-24h", type: "roll", rollStyle: "echo", mode: "24h", author: "friend", likes: 0, comments: [],
+      items: [
+        { id: "one", imagePath: "one.jpg", note: "first memory" },
+        { id: "two", imagePath: "two.jpg", note: "second memory" },
+        { id: "three", imagePath: "three.jpg", note: "third memory" },
+      ],
+    };
+    const { container } = render(<Viewer post={post} currentUserId="me" />);
+    for (const name of ["first memory", "second memory", "third memory"]) fireEvent.load(screen.getByRole("img", { name }));
+    fireEvent.click(screen.getByRole("button", { name: "Play motion" }));
+    act(() => vi.advanceTimersByTime(3200));
+    expect(screen.getByRole("progressbar", { name: "Media 2 of 3" })).toBeInTheDocument();
+    expect(container.querySelector(".roll-echo-inset img")).toHaveAttribute("src", "https://cdn.example.com/one.jpg");
+    fireEvent.click(screen.getByRole("button", { name: /comments/i }));
+    act(() => vi.advanceTimersByTime(6400));
+    expect(screen.getByRole("progressbar", { name: "Media 2 of 3" })).toBeInTheDocument();
+    expect(container.querySelector(".roll-echo-inset")).toBeNull();
+  });
 });

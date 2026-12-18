@@ -23,6 +23,7 @@ import Home, { Viewer } from "../features/home/Home.jsx";
 import { closeAllMediaSessions } from "../features/home/mediaSessionApi.js";
 
 import CreateChoose from "../features/capture/CreateChoose.jsx";
+import { normalizeRollStyle, validateRollFrameCount } from "../features/capture/rollMotion.js";
 import {
   DumpBuilder,
   RollBuilder,
@@ -97,6 +98,7 @@ function formatDumpRecord(dump) {
     authorId: dump.user_id,
     type: dump.type,
     frameCount: dump.frame_count,
+    rollStyle: dump.type === "roll" ? normalizeRollStyle(dump.roll_style) : "classic",
     mood: dump.mood,
     mode: dump.expiry,
     allowOthersToKeep: Boolean(dump.allow_others_to_keep),
@@ -669,7 +671,7 @@ function AccountApp({ session, authScope }) {
     }
   };
 
-  const postRoll = async ({ mood, expiry, channel, frameCount, items, musicTrack = null, location = null, taggedUsers = [], allowOthersToKeep = true }) => {
+  const postRoll = async ({ mood, expiry, channel, frameCount, rollStyle = "classic", items, musicTrack = null, location = null, taggedUsers = [], allowOthersToKeep = true }) => {
     const current = authScope.isCurrent;
     if (!current()) return;
     let uploadedPaths = [];
@@ -678,6 +680,8 @@ function AccountApp({ session, authScope }) {
       if (!current()) return;
       if (!quota.remaining) throw new Error("You have reached the 3-post limit for the last 24 hours. Try again after your oldest post rolls out.");
       const imageFiles = (items || []).map((item) => item.imageFile).filter(Boolean);
+      validateRollFrameCount(frameCount);
+      if (imageFiles.length !== frameCount || items.length !== frameCount) throw new Error("Roll frame count does not match its photos.");
       uploadedPaths = await uploadDumpImages(imageFiles, captureAuthScope(authScope, current));
       if (!current()) return;
       const itemsWithPaths = (items || []).map((item, index) => ({ note: item.note || "", imagePath: uploadedPaths[index] || null, mediaBucket: PRIVATE_DUMP_MEDIA_BUCKET }));
@@ -688,6 +692,7 @@ function AccountApp({ session, authScope }) {
         expiry,
         context: `${frameCount} frame roll`,
         frameCount,
+        rollStyle,
         items: itemsWithPaths,
         musicTrackId: musicTrack?.id || null,
         location,
@@ -696,6 +701,9 @@ function AccountApp({ session, authScope }) {
       }, captureAuthScope(authScope, current));
       if (!current()) return;
       const newRoll = {
+        type: "roll",
+        frameCount,
+        rollStyle: normalizeRollStyle(savedDump.roll_style),
         id: savedDump.id,
         channel,
         author: supabaseProfile?.username || activeSpace.handle,
