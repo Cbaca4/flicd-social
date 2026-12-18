@@ -1,0 +1,21 @@
+.roll-style-options { display: grid; gap: 8px; margin-top: 12px; }
+.btn.roll-style-option { display: grid; gap: 4px; text-align: left; white-space: normal; padding: 12px; }
+.roll-style-option span { font-size: .8rem; opacity: .8; line-height: 1.4; }
+.roll-style-option[aria-pressed="true"] { border-color: var(--amber, #d098e6); box-shadow: inset 0 0 0 1px var(--amber, #d098e6); }
+.roll-preview-stage { position: relative; overflow: hidden; aspect-ratio: 4/5; max-height: 55dvh; background: #08080c; border-radius: 14px; margin: 10px 0; isolation: isolate; }
+.roll-preview-stage > img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.roll-preview-controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.roll-motion-toggle { margin-top: 8px; background: rgba(12, 10, 17, .88); color: #fff; }
+.viewer-overlay .roll-motion-toggle { position: absolute; z-index: 6; top: max(72px, calc(env(safe-area-inset-top) + 60px)); left: 16px; margin: 0; }
+.roll-motion-photo.is-playing.roll-motion-cinema { animation: roll-cinema-push 3200ms ease-out both; }
+.roll-motion-photo.is-playing.roll-motion-echo { animation: roll-echo-arrival 700ms ease-out both; }
+.roll-echo-inset { pointer-events: none; position: absolute; z-index: 2; top: 18%; right: 8%; width: 30%; aspect-ratio: 4/5; padding: 3px; background: #e9ded0; box-shadow: 0 6px 24px #0009; overflow: hidden; transform: rotate(4deg); }
+.roll-echo-inset img { width: 100%; height: 100%; object-fit: contain; display: block; background: #111; }
+.roll-echo-nested { position: absolute; right: 7%; top: 14%; width: 32%; aspect-ratio: 4/5; padding: 1px; background: #eee1d2; box-shadow: 0 2px 7px #0008; transform: rotate(-4deg); }
+.roll-echo-inset.is-playing { animation: roll-echo-shrink 850ms cubic-bezier(.22,.7,.25,1) both; }
+@keyframes roll-cinema-push { from { scale: 1; } to { scale: 1.08; } }
+@keyframes roll-echo-arrival { from { opacity: .55; scale: 1.035; } to { opacity: 1; scale: 1; } }
+@keyframes roll-echo-shrink { from { transform: translate(-80%, 60%) scale(2.4) rotate(0); opacity: .55; } to { transform: rotate(4deg); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .roll-motion-photo.is-playing, .roll-echo-inset.is-playing { animation: none !important; }
+}

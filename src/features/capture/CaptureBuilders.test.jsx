@@ -104,3 +104,27 @@ describe("RollBuilder publishing", () => {
     }
   });
 });
+
+describe("Roll Motion creation", () => {
+  it("accepts a one-frame gallery Roll, rejects excess frames, and publishes the selected style", async () => {
+    vi.useFakeTimers();
+    try {
+      const onPost = vi.fn().mockResolvedValue(undefined);
+      const { container, unmount } = render(<RollBuilder activeSpaceId="main" onCancel={() => {}} onPost={onPost} />);
+      const scope = within(container);
+      fireEvent.click(scope.getByRole("button", { name: "1 frame" }));
+      fireEvent.click(scope.getByRole("button", { name: "Start roll" }));
+      const gallery = container.querySelector('input[type="file"][multiple]');
+      fireEvent.change(gallery, { target: { files: [makeFile("a.jpg"), makeFile("b.jpg")] } });
+      expect(scope.getByRole("alert")).toHaveTextContent("Choose up to 1");
+      fireEvent.change(gallery, { target: { files: [makeFile("a.jpg")] } });
+      fireEvent.click(scope.getByRole("button", { name: /Cinema/ }));
+      expect(scope.getByRole("button", { name: /Cinema/ })).toHaveAttribute("aria-pressed", "true");
+      fireEvent.click(scope.getByRole("button", { name: "Develop roll" }));
+      await act(async () => vi.advanceTimersByTimeAsync(500));
+      await act(async () => fireEvent.click(scope.getByRole("button", { name: "Post roll" })));
+      expect(onPost).toHaveBeenCalledWith(expect.objectContaining({ frameCount: 1, rollStyle: "cinema", expiry: "once" }));
+      unmount();
+    } finally { vi.useRealTimers(); }
+  });
+});

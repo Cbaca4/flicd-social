@@ -16,6 +16,9 @@ import PostMetadataOverlay from './PostMetadataOverlay.jsx';
 import { getActiveAudio, playAudioUrl, setAudioMuted, stopAudio } from '../music/audioController.js';
 import { distanceKm, formatDistanceKm } from './distance.js';
 import '../social/CommentComposer.css';
+import { getRollMotionStyle } from '../capture/rollMotion.js';
+import { useRollMotion } from '../capture/useRollMotion.js';
+import { RollEchoInset, RollMotionControls } from '../capture/RollMotion.jsx';
 
 function timeLeft(post){
   if(post.mode==='once')return post.viewed?'media viewed':'view once';
@@ -42,7 +45,7 @@ function useDumpMediaUrl(item, enabled = true) {
   return item?.imageUrl || (resolved?.key === key ? resolved.url : null) || getDumpItemMediaUrl(imagePath, mediaBucket);
 }
 
-function MediaFrame({ item, index, post, onUserSelect, musicMuted = false, musicPlaying = false, onToggleMusic, distanceLabel = "", blurred = false, alreadyViewed = false, onReveal, onImageError }) {
+function MediaFrame({ item, index, post, onUserSelect, musicMuted = false, musicPlaying = false, onToggleMusic, distanceLabel = "", blurred = false, alreadyViewed = false, onReveal, onImageError, motionStyle = "classic", motionPlaying = false, echoUrl = null, nestedEchoUrl = null, onMediaReady }) {
   const [failedUrl, setFailedUrl] = React.useState(null);
   // Never fetch view-once image bytes while the reveal overlay is showing.
   const imageUrl = useDumpMediaUrl(item, !blurred);
@@ -71,8 +74,10 @@ function MediaFrame({ item, index, post, onUserSelect, musicMuted = false, music
       <div className="post-media" style={{ background: gradients[((Number(post.id) || 0) + index) % gradients.length] }}>
         <img
           src={imageUrl}
+          className={`roll-motion-photo roll-motion-${motionStyle}${motionPlaying ? " is-playing" : ""}`}
+          onLoad={() => onMediaReady?.(index, imageUrl)}
           alt={item?.note || `Moment ${index + 1}`}
-          onError={() => { setFailedUrl(imageUrl); onImageError?.(); }}
+          onError={() => { setFailedUrl(imageUrl); onMediaReady?.(index, null); onImageError?.(); }}
           style={{
             width: "100%",
             height: "auto",
@@ -84,6 +89,7 @@ function MediaFrame({ item, index, post, onUserSelect, musicMuted = false, music
             transform: blurred ? "scale(1.08)" : "none",
           }}
         />
+        {!blurred && motionStyle === "echo" && <RollEchoInset url={echoUrl} nestedUrl={nestedEchoUrl} playing={motionPlaying} />}
         <PostMetadataOverlay post={post} distanceLabel={distanceLabel} onToggleMusic={onToggleMusic} musicMuted={musicMuted} musicPlaying={musicPlaying} />
         {musicToggle}
         {blurred && (
@@ -150,11 +156,37 @@ function MediaFrame({ item, index, post, onUserSelect, musicMuted = false, music
   );
 }
 
-function SwipeMediaCarousel({ post, index, onIndexChange, onUserSelect, musicMuted, musicPlaying, onToggleMusic, distanceLabel, revealedOnce, onceViewedAtOpen, onReveal, onImageError }) {
+function SwipeMediaCarousel({ post, index, onIndexChange, onUserSelect, musicMuted, musicPlaying, onToggleMusic, distanceLabel, revealedOnce, onceViewedAtOpen, onReveal, onImageError, motionAllowed = false }) {
   const [dragX, setDragX] = React.useState(0);
   const [dragging, setDragging] = React.useState(false);
   const viewportRef = React.useRef(null);
   const gestureRef = React.useRef(null);
+  const style = getRollMotionStyle(post);
+  const enabled = motionAllowed && style !== "classic";
+  const [readyFrames, setReadyFrames] = React.useState(() => new Map());
+  const onMediaReady = React.useCallback((frame, url) => {
+    setReadyFrames(current => {
+      if ((current.get(frame) || null) === url) return current;
+      const next = new Map(current);
+      if (url) next.set(frame, url); else next.delete(frame);
+      return next;
+    });
+  }, []);
+  // Only reuse a URL already loaded by an existing slide. Never sign or
+  // request an extra protected frame for an inset. For View Once, require
+  // the exact URL from this currently revealed session.
+  const loadedFrameUrl = frame => {
+    const url = readyFrames.get(frame);
+    return post.mode === "once" && post.items?.[frame]?.imageUrl !== url ? null : url;
+  };
+  const motion = useRollMotion({
+    enabled,
+    ready: Boolean(loadedFrameUrl(index)),
+    index,
+    count: post.items?.length || 1,
+    onAdvance: onIndexChange,
+  });
+
 
   const moveTo = React.useCallback((nextIndex) => {
     const last = Math.max(0, (post.items?.length || 1) - 1);
@@ -174,9 +206,11 @@ function SwipeMediaCarousel({ post, index, onIndexChange, onUserSelect, musicMut
       if (event.target?.closest?.("input, textarea, select, [contenteditable='true'], button, a")) return;
 
       if (event.key === "ArrowLeft") {
+        motion.pause();
         event.preventDefault();
         moveTo(index - 1);
       } else if (event.key === "ArrowRight") {
+        motion.pause();
         event.preventDefault();
         moveTo(index + 1);
       }
@@ -192,6 +226,7 @@ function SwipeMediaCarousel({ post, index, onIndexChange, onUserSelect, musicMut
     if (event.button !== undefined && event.button !== 0) return;
     if (event.target?.closest?.("[data-media-interactive], button, input, textarea, select, video, audio, a")) return;
 
+    motion.pause();
     gestureRef.current = {
       pointerId: event.pointerId,
       startX: event.clientX,
@@ -276,7 +311,12 @@ function SwipeMediaCarousel({ post, index, onIndexChange, onUserSelect, musicMut
               distanceLabel={distanceLabel}
               blurred={post.mode === "once" && (onceViewedAtOpen || !revealedOnce)}
               alreadyViewed={post.mode === "once" && onceViewedAtOpen}
-              onImageError={onImageError}
+              onImageError={() => { if (index === itemIndex) motion.pause(); onImageError?.(); }}
+              onMediaReady={style === "classic" ? undefined : onMediaReady}
+              motionStyle={enabled && index === itemIndex ? style : "classic"}
+              motionPlaying={motion.playing && index === itemIndex}
+              echoUrl={enabled && index === itemIndex ? loadedFrameUrl(itemIndex - 1) : null}
+              nestedEchoUrl={enabled && index === itemIndex ? loadedFrameUrl(itemIndex - 2) : null}
               onReveal={() => {
                 if (itemIndex !== index || post.mode !== "once" || revealedOnce) return;
                 onReveal?.();
@@ -285,6 +325,7 @@ function SwipeMediaCarousel({ post, index, onIndexChange, onUserSelect, musicMut
           </div>
         ))}
       </div>
+      {enabled && <RollMotionControls playing={motion.playing} onToggle={motion.toggle} />}
       {post.items?.length > 1 && (
         <span className="post-media-counter flicd-mono" aria-live="polite">
           {index + 1}/{post.items.length}
@@ -992,6 +1033,7 @@ function ViewerSession({post,onClose,onLike,onComment,onKeep,onMarkViewed,likePe
             distanceLabel={distanceLabel}
             onImageError={isOwnOnce ? () => setUnlockError("Your browser could not display this original photo. Retry photo.") : undefined}
             revealedOnce={revealedOnce}
+            motionAllowed={!commentsOpen && !unlockingOnce && !ownerLoading && !unlockError && (post.mode !== "once" || (revealedOnce && !onceLocked && Boolean(unlockedMediaUrls?.length)))}
             onceViewedAtOpen={onceLocked}
             onReveal={async () => {
               if (post.mode !== "once" || isOwnOnce || onceLocked || revealedOnce || revealPendingRef.current) return;

@@ -86,3 +86,20 @@ it("does not report success if the separately fetched committed row is inaccessi
   await expect(createDump({ type: "dump", expiry: "24h" }, testAuthScope("owner"))).rejects.toBe(denied);
   expect(single).toHaveBeenCalledTimes(1);
 });
+
+it("stores a selected Motion style only for Rolls and rejects out-of-bounds new Rolls before writing", async () => {
+  let inserted;
+  const insert = vi.fn(async row => { inserted = row; return { error: null }; });
+  const insertItems = vi.fn(async () => ({ error: null }));
+  const single = vi.fn(async () => ({ data: { ...inserted }, error: null }));
+  from.mockImplementation(table => table === "dumps"
+    ? { insert, select: () => ({ eq: () => ({ single }) }) }
+    : { insert: insertItems });
+  const items = [{ imagePath: "owner/one.png" }];
+  const motion = await createDump({ type: "roll", frameCount: 1, expiry: "once", rollStyle: "echo", items }, testAuthScope("owner"));
+  expect(motion.roll_style).toBe("echo");
+  await createDump({ type: "dump", expiry: "24h", rollStyle: "echo", items }, testAuthScope("owner"));
+  expect(inserted).not.toHaveProperty("roll_style");
+  await expect(createDump({ type: "roll", frameCount: 9, items }, testAuthScope("owner"))).rejects.toThrow(/1 and 8/);
+  expect(insert).toHaveBeenCalledTimes(2);
+});
